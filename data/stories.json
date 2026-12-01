@@ -1,6 +1,127 @@
 {
-  "updated_at": "2026-11-30T11:40:57.109588+00:00",
+  "updated_at": "2026-12-01T02:15:09.610265+00:00",
   "stories": [
+    {
+      "id": "10d2162787d225ebcdd5",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-11-30T22:15:02+00:00",
+      "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "76006c920dd9966c85c0",
+      "title": "v3.61.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-11-30T21:21:41+00:00",
+      "summary": "3.61.0 (2026-11-30)\nFeatures\n\napi: deprecate Evals and saved prompt references (#4351) (d46cf5b)\n\nBug Fixes\n\nhonor module base URL changes for WebSocket connections (#4319) (3146a6d)\nrecheck browser cancellation after approval callbacks (#4322) (0633d4f)\n\nPerformance Improvements\n\nverify webhook signatures in chunks (#4324) (0d74230)\n\nChores\n\ndeps-dev: bump pydantic from 1.10.26 to 2.14.3 (#4314) (1da66c4)\ndeps: bump actions/create-github-app-token from 3.3.0 to 3.4.0 (#4345) (e9d2ce6)\ndeps: bump astral-sh/setup-uv from 10.3.3 to 10.4.0 (#4347) (06d1f4d)\ndeps: bump openai/codex-action from 1.13 to 1.14 (#4346) (0c1b4e7)\ndeps: bump the codeql ",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "8bc12d7dba533aedfe60",
+      "title": "v2.15.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "source": "Anthropic SDK",
+      "source_type": "Release",
+      "published_at": "2026-11-30T19:30:21+00:00",
+      "summary": "Features\n\napi: add api_key_requester_unconfirmed error code to the Admin API\napi: add error codes for cost report size limits\napi: add the user_profile_cleared error code to workspace updates\n\nBug Fixes\n\n\nclient: tighten argument checks in structured output helpers\n\n\ncredentials: refresh after a 401 even if a hook changes the Authorization header\nA 401 now also drops the cached token when max_retries=0, so the next call refreshes it.\n\n\ncredentials: stop processes sharing one login from refreshing each other's tokens in a loop\n\n\nChores\n\napi: remove retired Claude Sonnet 4.5 models\ndocs: clarify which speed needs the fast mode beta header\ndocs:",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "1d9c27bcf31d58dcf0ef",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "source": "Google Research",
+      "source_type": "Official",
+      "published_at": "2026-11-30T19:25:53+00:00",
+      "summary": "Climate & Sustainability",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "38e7f0747aa5534c86ff",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-11-30T17:30:00+00:00",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "b87677b6ad6745b13bf9",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "source": "Microsoft Research",
+      "source_type": "Official",
+      "published_at": "2026-11-30T17:00:54+00:00",
+      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery.\nThe post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "4fa80021a48c66145771",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "b0781d4fb6cfd1395c8e",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-11-30T16:17:39+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcbf88f",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-11-30T15:10:01+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "a5b261eb143af56bd648",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "08fba4038b5b168c1126",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-11-30T13:56:10+00:00",
+      "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "6852b0c2f6764cdd54ca",
       "title": "Edge AI in wonderland",
@@ -10,6 +131,17 @@
       "published_at": "2026-11-30T11:16:32+00:00",
       "summary": "",
       "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "c342853d324ffd162b14",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "importance": 4,
       "status": "PRIMARY SOURCE"
     },
     {
@@ -286,6 +418,28 @@
       "summary": "arXiv:2611.35566v1 Announce Type: new \nAbstract: Wildfire evacuations can cause abrupt network-wide traffic conditions, leading to congestion and safety risks for evacuees. Knowing the traffic conditions in advance can improve overall evacuation traffic management. However, limited availability of wildfire evacuation traffic data poses a challenge for training reliable traffic prediction models. It is therefore important to evaluate whether models trained on regular traffic data can generalize to unseen wildfire evacuations. This study develops a graph learning-based model using routinely available traffic data for network-wide real-time traf",
       "importance": 2,
       "status": "PREPRINT"
+    },
+    {
+      "id": "ed36a6f663ddfbb00cf6",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "a435f3dde9cf1dba2e55",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
     },
     {
       "id": "0aaac66dce9dd6761b33",
@@ -4794,160 +4948,6 @@
       "source_type": "Official",
       "published_at": "2026-11-11T00:00:00+00:00",
       "summary": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "60786b016c122ab8631c",
-      "title": "v0.40.17-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc0",
-      "source": "Ollama",
-      "source_type": "Release",
-      "published_at": "2026-11-10T21:42:11+00:00",
-      "summary": "MLX, MLX-C: version bump (#19647)",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "e1742b0ed40ea563844b",
-      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
-      "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
-      "source": "Microsoft Research",
-      "source_type": "Official",
-      "published_at": "2026-11-10T20:52:56+00:00",
-      "summary": "Microsoft researchers have discovered &#8220;Lazarus,&#8221; a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or terminal access. A triggered model could quietly download and run attacker code, [&#8230;]\nThe post Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents appeared first on Microsoft Research.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "c0101f36ad82bf9132fd",
-      "title": "Gemini Intelligence: New features, on more devices",
-      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-      "source": "Google AI",
-      "source_type": "Official",
-      "published_at": "2026-11-10T19:00:00+00:00",
-      "summary": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "48b7a73b34c5d20c41f5",
-      "title": "v2.8.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.8.0",
-      "source": "Anthropic SDK",
-      "source_type": "Release",
-      "published_at": "2026-11-10T16:32:58+00:00",
-      "summary": "Features\n\napi: add Claude Tag metrics to the analytics summaries and users reports\napi: add reply_mode to Claude Tag Slack channel settings\n\nBug Fixes\n\nbedrock: send \";\" in a model ID as is, and refuse a model ID whose part before the first \";\" is empty, \".\" or \"..\"\ngoogle-cloud: percent-encode the project, location and workspace ID in the workspace and organization base URL paths\ngoogle-cloud: refuse an empty project, location or workspace ID that would be written into a derived base URL\nvertex: refuse an empty model, project ID or region instead of writing it into the request path\nvertex: send \";\" in the model as %3B in the request path\n\nCh",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "6d8eb3bcd497222db158",
-      "title": "Gemini 4 Carbon is now available",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "source": "Google DeepMind",
-      "source_type": "Official",
-      "published_at": "2026-11-10T16:03:47+00:00",
-      "summary": "",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "59a8a5dd3afc5312ddae",
-      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "source": "Google AI",
-      "source_type": "Official",
-      "published_at": "2026-11-10T14:00:00+00:00",
-      "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "ef83b8dc18b1604dec2e",
-      "title": "Google Cloud launches Gemini for healthcare.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-      "source": "Google AI",
-      "source_type": "Official",
-      "published_at": "2026-11-10T13:00:00+00:00",
-      "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "f321c904268bcef29356",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "source": "Google DeepMind",
-      "source_type": "Official",
-      "published_at": "2026-11-10T12:02:28+00:00",
-      "summary": "AlphaProof Code agents wrote three  million lines of proofs in Lean to verify Signal’s core encryption.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "0f0020abcf733229d29f",
-      "title": "Helping caregivers use AI in everyday life",
-      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-11-10T12:00:00+00:00",
-      "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "d0f9bf46fa9dba7cc8ef",
-      "title": "Opening the datasets behind our AI weather models",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "source": "Google DeepMind",
-      "source_type": "Official",
-      "published_at": "2026-11-10T11:13:04+00:00",
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "991ad48e8559b2fefa9f",
-      "title": "Introducing Businesses in ChatGPT",
-      "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-11-10T10:00:00+00:00",
-      "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "69d4d9d74efa01629a6c",
-      "title": "Closing the AI guidance gap in education",
-      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-11-10T09:00:00+00:00",
-      "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "9092d5eb66f29547408d",
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "f3fc54cd1d78c100d666",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "url": "https://openai.com/index/ai-effect-on-freelance-work",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-11-10T07:00:00+00:00",
-      "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     }
