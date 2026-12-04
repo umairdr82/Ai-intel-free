@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-04T09:44:23.145065+00:00",
+  "updated_at": "2026-12-04T19:08:41.788234+00:00",
   "stories": [
+    {
+      "id": "e7551dee97c1f93891f0",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "source": "Google Research",
+      "source_type": "Official",
+      "published_at": "2026-12-04T16:05:12+00:00",
+      "summary": "General Science",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "7dd96501f27b5a89d487",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "4d233fcb8e8623e42c81",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "768085c860f849e99a47",
+      "title": "Release v5.26.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+      "source": "Transformers",
+      "source_type": "Release",
+      "published_at": "2026-12-04T12:19:57+00:00",
+      "summary": "New Model additions\nQwen4\n\nQwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles image and video inputs. The documentation shows usage with the Qwen/Qwen4-27B checkpoint.\nLinks: Documentation\n\nAdd qwen4 (#51678) by @vasqu in #51678\n\nQwen4 MoE\nQwen4 MoE uses the mixture-of-experts and per-layer embedding architecture described in Qwen4-Exp. Qwen4MoeForCausalLM handles text generation, and Qwen4MoeForConditionalGeneration handles image and vide",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "a976c1664f369552e011",
       "title": "v0.40.21",
@@ -286,17 +330,6 @@
       "summary": "arXiv:2612.04935v1 Announce Type: new \nAbstract: Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For real-time tasks, teams must act in small time frames while agents still share private observations about the environment, creating a speed-expressiveness tension seldom covered by existing benchmarks. Our work aims to fill this gap. Here we introduce PingParty, a benchmark that tests the behavior for collaborative tasks when the world keeps running while multiple agents decide, where the action of an ",
       "importance": 3,
       "status": "PREPRINT"
-    },
-    {
-      "id": "768085c860f849e99a47",
-      "title": "Release v5.26.0",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
-      "source": "Transformers",
-      "source_type": "Release",
-      "published_at": "2026-12-04T02:09:29+00:00",
-      "summary": "New Model additions\nQwen4\n\nQwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles image and video inputs. The documentation shows usage with the Qwen/Qwen4-27B checkpoint.\nLinks: Documentation\n\nAdd qwen4 (#51678) by @vasqu in #51678\n\nQwen4 MoE\nQwen4 MoE uses the mixture-of-experts and per-layer embedding architecture described in Qwen4-Exp. Qwen4MoeForCausalLM handles text generation, and Qwen4MoeForConditionalGeneration handles image and vide",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
     },
     {
       "id": "940ee6f9a672f7748cd3",
@@ -4916,39 +4949,6 @@
       "published_at": "2026-11-17T18:20:40+00:00",
       "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.\nThe post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog.",
       "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "8f6af8c44a4a1bfb5de3",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-11-17T17:45:00+00:00",
-      "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "b451aff394adbb427d3a",
-      "title": "Put Gemini to work for you",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "source": "Google AI",
-      "source_type": "Official",
-      "published_at": "2026-11-17T17:00:00+00:00",
-      "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "46af5006ff7ddd91e255",
-      "title": "Can AI help build a healthier future?",
-      "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
-      "source": "Microsoft Research",
-      "source_type": "Official",
-      "published_at": "2026-11-17T16:52:17+00:00",
-      "summary": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more.\nThe post Can AI help build a healthier future? appeared first on Microsoft Research.",
-      "importance": 3,
       "status": "PRIMARY SOURCE"
     }
   ],
