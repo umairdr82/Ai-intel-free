@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-05T01:50:36.511907+00:00",
+  "updated_at": "2026-12-05T10:46:46.923970+00:00",
   "stories": [
+    {
+      "id": "3a75fd8ad4b02e46e5f5",
+      "title": "v3.65.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-05T04:19:10+00:00",
+      "summary": "3.65.0 (2026-12-05)\nFeatures\n\napi: group Completions usage and costs by completion window (#4376) (0a8da2d)",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "60c406ce7c5cc8221b57",
+      "title": "v3.64.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-05T02:59:33+00:00",
+      "summary": "3.64.0 (2026-12-05)\n⚠ BREAKING CHANGES\n\napi: Type checkers can flag direct provider.region access even for bucket-only callers. At runtime, reading it on a custom endpoint raises AttributeError. Check provider.type != \"custom_endpoint\" first. (#4374)\n\nFeatures\n\napi: add memory and history to beta agents (#4372) (cc52701)\napi: add model and token category to organization costs (#4365) (43b6ff6)\napi: add project API key status filters (#4371) (7adbcba)\napi: support custom HTTPS providers for external storage (#4374) (dfed070)\n\nBug Fixes\n\nstreaming: omit payloads from invalid delta errors (#4375) (ba6e577)\n\nChores\n\napi: clarify agent session del",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "8ea3c512a360d4e7d081",
+      "title": "v0.40.22-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-04T23:15:13+00:00",
+      "summary": "llm: give EmbeddingGemma 2 images the reference 280-token budget (#20…",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "e7551dee97c1f93891f0",
       "title": "Commitment tuning: Training reasoning models without annotated rationales",
@@ -4917,40 +4950,7 @@
       "summary": "3.54.0 (2026-11-17)\nFeatures\n\napi: type Managed Agents budget events (#4284) (c5da68a)",
       "importance": 3,
       "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "9e4ff1fcd587dff8c9da",
-      "title": "v3.53.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.53.0",
-      "source": "OpenAI SDK",
-      "source_type": "Release",
-      "published_at": "2026-11-17T18:40:24+00:00",
-      "summary": "3.53.0 (2026-11-17)\nFeatures\n\napi: add 2-hour and 8-hour Responses background windows (720bcb5)\napi: add the GPT-6.2 Astra Law Responses model identifier (720bcb5)\napi: add the GPT-6.2 Astra model identifier (720bcb5)\napi: add the GPT-6.2 Sol model identifier (720bcb5)",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "52d4e662171d57b4a5c1",
-      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-      "source": "GitHub AI",
-      "source_type": "Official",
-      "published_at": "2026-11-17T18:29:29+00:00",
-      "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.\nThe post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog.",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "8dc839ee9693568f48e5",
-      "title": "v2.10.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.10.0",
-      "source": "Anthropic SDK",
-      "source_type": "Release",
-      "published_at": "2026-11-17T18:28:13+00:00",
-      "summary": "Features\n\napi: add beta support for the billing_policy request parameter\napi: add contract_spend_limit_reached error code to messages\napi: add error codes for linked billing refusals\napi: add the user_profile_billing_not_authorized error code\napi: add webhook events for external key failure and recovery\n\nBug Fixes\n\nclient: stop reporting failed aiohttp connections as timeouts\ntypes: keep deprecated model aliases and the types nested under them working\n\nChores\n\n\napi: rename error data models, deprecating the old names\n\n\ndocs: clarify which AWS KMS keys a workspace can use on Claude Platform on AWS\n\n\ndocs: clarify which credential work get, upd",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
     }
   ],
-  "sources_checked": 13
+  "sources_checked": 12
 }
