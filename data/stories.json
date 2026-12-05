@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:08:41.788234+00:00",
+  "updated_at": "2026-12-05T01:50:36.511907+00:00",
   "stories": [
     {
       "id": "e7551dee97c1f93891f0",
@@ -361,6 +361,17 @@
       "source_type": "Official",
       "published_at": "2026-12-04T00:00:00+00:00",
       "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "d5586bff1aad9fb6a4c5",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -4938,17 +4949,6 @@
       "published_at": "2026-11-17T18:28:13+00:00",
       "summary": "Features\n\napi: add beta support for the billing_policy request parameter\napi: add contract_spend_limit_reached error code to messages\napi: add error codes for linked billing refusals\napi: add the user_profile_billing_not_authorized error code\napi: add webhook events for external key failure and recovery\n\nBug Fixes\n\nclient: stop reporting failed aiohttp connections as timeouts\ntypes: keep deprecated model aliases and the types nested under them working\n\nChores\n\n\napi: rename error data models, deprecating the old names\n\n\ndocs: clarify which AWS KMS keys a workspace can use on Claude Platform on AWS\n\n\ndocs: clarify which credential work get, upd",
       "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "f3840fb54b544918c469",
-      "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-      "source": "GitHub AI",
-      "source_type": "Official",
-      "published_at": "2026-11-17T18:20:40+00:00",
-      "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.\nThe post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog.",
-      "importance": 4,
       "status": "PRIMARY SOURCE"
     }
   ],
