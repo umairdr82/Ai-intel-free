@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-05T10:46:46.923970+00:00",
+  "updated_at": "2026-12-05T19:17:51.668268+00:00",
   "stories": [
+    {
+      "id": "8ea3c512a360d4e7d081",
+      "title": "v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-05T16:41:42+00:00",
+      "summary": "What's Changed\n\nrenderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178\ninkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127\nmlxrunner: persist inactive conversation caches by @dhiltgen in #19745\nllm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #20157\n\nFull Changelog: v0.40.21...v0.40.22-rc0",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "4f74d0be62886077cb1d",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "3a75fd8ad4b02e46e5f5",
       "title": "v3.65.0",
@@ -20,17 +42,6 @@
       "source_type": "Release",
       "published_at": "2026-12-05T02:59:33+00:00",
       "summary": "3.64.0 (2026-12-05)\n⚠ BREAKING CHANGES\n\napi: Type checkers can flag direct provider.region access even for bucket-only callers. At runtime, reading it on a custom endpoint raises AttributeError. Check provider.type != \"custom_endpoint\" first. (#4374)\n\nFeatures\n\napi: add memory and history to beta agents (#4372) (cc52701)\napi: add model and token category to organization costs (#4365) (43b6ff6)\napi: add project API key status filters (#4371) (7adbcba)\napi: support custom HTTPS providers for external storage (#4374) (dfed070)\n\nBug Fixes\n\nstreaming: omit payloads from invalid delta errors (#4375) (ba6e577)\n\nChores\n\napi: clarify agent session del",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "8ea3c512a360d4e7d081",
-      "title": "v0.40.22-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
-      "source": "Ollama",
-      "source_type": "Release",
-      "published_at": "2026-12-04T23:15:13+00:00",
-      "summary": "llm: give EmbeddingGemma 2 images the reference 280-token budget (#20…",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -4938,17 +4949,6 @@
       "published_at": "2026-11-18T00:00:00+00:00",
       "summary": "",
       "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "7d27c57b2467269bce1b",
-      "title": "v3.54.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.54.0",
-      "source": "OpenAI SDK",
-      "source_type": "Release",
-      "published_at": "2026-11-17T22:42:56+00:00",
-      "summary": "3.54.0 (2026-11-17)\nFeatures\n\napi: type Managed Agents budget events (#4284) (c5da68a)",
-      "importance": 3,
       "status": "PRIMARY SOURCE"
     }
   ],
