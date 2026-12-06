@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:17:51.668268+00:00",
+  "updated_at": "2026-12-06T01:43:05.381322+00:00",
   "stories": [
     {
       "id": "8ea3c512a360d4e7d081",
@@ -921,7 +921,7 @@
       "source": "OpenAI",
       "source_type": "Official",
       "published_at": "2026-12-02T08:00:00+00:00",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
