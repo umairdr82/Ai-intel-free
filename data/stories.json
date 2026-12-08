@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-07T11:38:22.559711+00:00",
+  "updated_at": "2026-12-08T02:05:50.200671+00:00",
   "stories": [
+    {
+      "id": "12181c5f33dc927ae90b",
+      "title": "v3.66.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-07T20:09:43+00:00",
+      "summary": "3.66.0 (2026-12-07)\nFeatures\n\napi: add moderation options to image edits (#4380) (22bb481)\napi: add subagent token usage (#4373) (1dc6f02)\napi: support cyber access programs on agent sessions (#4378) (05bd7a3)\nwebsockets: add opt-in SDK errors on connect (#4386) (5dd0459)\n\nChores\n\ndeps-dev: bump the python-maintenance group with 2 updates (#4381) (a165b8a)\ndeps-dev: update Pydantic v2 to 2.14.4 and preserve v1 coverage (#4382) (7806bfb)\ndeps: bump the codeql group with 2 updates (#4383) (3b41851)",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "c8d7572b3b797e075d24",
+      "title": "v2.18.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "source": "Anthropic SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-07T18:36:26+00:00",
+      "summary": "Features\n\n\napi: add plugin_id to organization skills analytics\n\n\napi: add policy attestations and eligibility lists to beta user profiles\nThe beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment URL method.\nAdded: policy_attestations, eligibility list methods (list, retrieve, download), programs, enforcement_status, enforcement_actions and a filter on enforcement status when listing.\nRemoved: trust_grants and its type, external_id and external_user_onboarded_at. Use programs, external_user_details.reference_id and exte",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "e247d10d144848f42203",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "summary": "Abstract intersecting boxes",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "d8e657b2dcb0d0d273a3",
+      "title": "Release v5.27.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "source": "Transformers",
+      "source_type": "Release",
+      "published_at": "2026-12-07T17:05:26+00:00",
+      "summary": "Release v5.27.0\nNew Model additions\nCohere ASR v2\n\nCohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version. It adds rotary position embeddings, QK normalization, SwiGLU feed-forward layers, RMSNorm, and grouped-query attention in the decoder. It transcribes 14 languages, with optional language detection, verbatim or clean transcript modes, long-audio chunking, and word-level timestamps at 10 ms or 80 ms resolution via CTC and word-boundary alignment heads.\nLinks: Documentation\n\nAdd Cohere ASR v2 (#51833) by @ebezzam in",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "a0bc238f53fc8d13a658",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nThe post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "dff7648d0c6aa951b9d9",
       "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
@@ -275,6 +330,17 @@
       "summary": "arXiv:2612.06726v1 Announce Type: new \nAbstract: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. A run succeeds only if its edit closes at least three quarters of the gap to a reference edit, passes the task's preservation gates, and breaks no rule, as judged by an LLM panel (a panel's label, not a person's). Twelve editors made 69 runs on three tasks, and success is rare: 10 r",
       "importance": 3,
       "status": "PREPRINT"
+    },
+    {
+      "id": "d46886757902f8d67810",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
     },
     {
       "id": "8ea3c512a360d4e7d081",
@@ -4884,72 +4950,6 @@
       "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
       "importance": 4,
       "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "99be0c0a7e074380d1a5",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-11-18T06:00:00+00:00",
-      "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "6657b68ae05560c458e0",
-      "title": "v3.55.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.55.0",
-      "source": "OpenAI SDK",
-      "source_type": "Release",
-      "published_at": "2026-11-18T05:21:54+00:00",
-      "summary": "3.55.0 (2026-11-18)\nFeatures\n\napi: add Live MCP server configuration (#4280) (f56a67f)\napi: hide Managed Agents session budget controls and events (#4289) (b78d3eb)",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "db6d264cb8dee98a9926",
-      "title": "NEBench R1: a Reasoning Benchmark for Evaluating Nuclear Domain Competence in Large Language Models",
-      "url": "https://arxiv.org/abs/2611.21682",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-18T05:00:00+00:00",
-      "summary": "arXiv:2611.21682v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly being explored for knowledge-intensive and safety-critical applications in nuclear engineering. However, existing nuclear-domain benchmarks provide limited content coverage or focus primarily on answer accuracy without systematically evaluating the quality of the underlying reasoning. This study introduces NEBench R1, a reasoning-oriented benchmark comprising 7,546 unique multiple-choice questions extracted from U.S. Nuclear Regulatory Commission (NRC) reactor operator licensing examinations covering 18 nuclear facilities. Each question is classifie",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "b86f222d774a432b6c15",
-      "title": "Chain-of-Thought Controllability Can Reduce Chain-of-Thought Monitorability",
-      "url": "https://arxiv.org/abs/2611.21799",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-18T05:00:00+00:00",
-      "summary": "arXiv:2611.21799v1 Announce Type: new \nAbstract: Chain-of-thought (CoT) monitoring is a promising tool for detecting hidden goals, off-task behavior, and other failures in AI agents. One risk is that models could deliberately shape their reasoning to make it opaque to monitors. We stress-test this risk through persona-control training: supervised fine-tuning on mathematical reasoning traces rewritten in the voices of diverse personas. This induces a broader ability to control CoT, even though training contains no monitor-evasion examples. In covert side-task evaluations, traces in which a gpt-oss-20b model organism completes the hidden side t",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "0be8d4aa156a99a812ba",
-      "title": "How Much of SAR Vehicle Recognition Is the Vehicle? Background Shortcuts, Angle Gaps and Partial Libraries on MSTAR and ATRNet-STAR",
-      "url": "https://arxiv.org/abs/2611.21827",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-18T05:00:00+00:00",
-      "summary": "arXiv:2611.21827v1 Announce Type: new \nAbstract: Deep networks score near 99% on the MSTAR vehicle benchmark, and the newer ATRNet-STAR benchmark was built to be harder. We ask how much of these scores comes from the vehicle itself. With a modern network (ConvNeXt-Small, 3 seeds) we first reproduce the known MSTAR result: with the central 96x96 pixels zeroed out, accuracy is still 73.3% (chance 10%). The same shortcut is present in ATRNet-STAR, which was collected across several scenes: with the vehicle removed, accuracy is 63.3% on the 40-class SOC split (chance 2.5%). Under the official scene-change split, the background stops helping and s",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "c60bbdbf2963b32b5840",
-      "title": "Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research",
-      "url": "https://arxiv.org/abs/2611.21832",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-18T05:00:00+00:00",
-      "summary": "arXiv:2611.21832v1 Announce Type: new \nAbstract: As AI systems are increasingly used to automate AI R&amp;D, misaligned systems could sabotage research intended to improve model safety and alignment. To stress-test defenses against such sabotage, we use a human expert as a proxy saboteur on AI safety research. We conduct a red-team/blue-team game where a human researcher runs AI safety experiments from scratch and auditors try to tell which were sabotaged and how. Given access to the full research transcript and the ability to run experiments, human auditors mostly fail to distinguish sabotaged from benign research: they achieve an AUROC of 0",
-      "importance": 2,
-      "status": "PREPRINT"
     }
   ],
   "sources_checked": 13
