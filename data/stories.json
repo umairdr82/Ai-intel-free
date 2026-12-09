@@ -1,6 +1,105 @@
 {
-  "updated_at": "2026-12-08T13:17:47.579466+00:00",
+  "updated_at": "2026-12-09T00:45:32.523947+00:00",
   "stories": [
+    {
+      "id": "ca5273349a795b8efe2d",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "source": "Google Research",
+      "source_type": "Official",
+      "published_at": "2026-12-08T22:34:04+00:00",
+      "summary": "Climate & Sustainability",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "03c2db5bfcdf675f6675",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-08T20:06:26+00:00",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.\nThe post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "4816f202c85eefc0393d",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-08T20:06:21+00:00",
+      "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "2989f3702bcda9b3afb6",
+      "title": "v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-08T18:24:16+00:00",
+      "summary": "What's Changed\n\nrenderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178\ninkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127\nmlxrunner: persist inactive conversation caches by @dhiltgen in #19745\nllm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #20157\n\nFull Changelog: v0.40.21...v0.40.22-rc0",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "ed1489c8631c87b39cf4",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "8930167b62139fb93b1e",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "c876d96cc3a8eb732c3c",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "bc6025967d0f52e622b2",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "source_type": "Official",
+      "published_at": "2026-12-08T14:20:38+00:00",
+      "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "6e720a665ec56d087e1e",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "0df759eb585486b7a009",
       "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
@@ -275,6 +374,17 @@
       "summary": "arXiv:2612.08413v1 Announce Type: new \nAbstract: Iatrogenic drug represents a major public health problem and can be caused by dosing errors, self-medication, or interactions between drugs (DDI), between drugs and proteins (DTI), between drugs and diseases (DSA), etc. Although pharmacovigilance has an important role in preventing them, its traditional approaches remain limited. To remedy this, methods based on artificial intelligence particularly deep learning applied to graphs have been proposed. Nevertheless, these methods often focus on a single type of relationship and fail to capture dependencies between drugs. To overcome these limitati",
       "importance": 2,
       "status": "PREPRINT"
+    },
+    {
+      "id": "9d9823e93f22dcd61429",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
     },
     {
       "id": "21baa3a3dd6fd4ff7e59",
@@ -629,17 +739,6 @@
       "status": "PRIMARY SOURCE"
     },
     {
-      "id": "8ea3c512a360d4e7d081",
-      "title": "v0.40.22",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
-      "source": "Ollama",
-      "source_type": "Release",
-      "published_at": "2026-12-05T16:41:42+00:00",
-      "summary": "What's Changed\n\nrenderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178\ninkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127\nmlxrunner: persist inactive conversation caches by @dhiltgen in #19745\nllm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #20157\n\nFull Changelog: v0.40.21...v0.40.22-rc0",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
       "id": "4f74d0be62886077cb1d",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -669,6 +768,17 @@
       "source_type": "Release",
       "published_at": "2026-12-05T02:59:33+00:00",
       "summary": "3.64.0 (2026-12-05)\n⚠ BREAKING CHANGES\n\napi: Type checkers can flag direct provider.region access even for bucket-only callers. At runtime, reading it on a custom endpoint raises AttributeError. Check provider.type != \"custom_endpoint\" first. (#4374)\n\nFeatures\n\napi: add memory and history to beta agents (#4372) (cc52701)\napi: add model and token category to organization costs (#4365) (43b6ff6)\napi: add project API key status filters (#4371) (7adbcba)\napi: support custom HTTPS providers for external storage (#4374) (dfed070)\n\nBug Fixes\n\nstreaming: omit payloads from invalid delta errors (#4375) (ba6e577)\n\nChores\n\napi: clarify agent session del",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "8ea3c512a360d4e7d081",
+      "title": "v0.40.22-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-04T23:15:13+00:00",
+      "summary": "llm: give EmbeddingGemma 2 images the reference 280-token budget (#20…",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -4838,116 +4948,6 @@
       "source_type": "Preprint",
       "published_at": "2026-11-19T05:00:00+00:00",
       "summary": "arXiv:2611.23410v1 Announce Type: new \nAbstract: While multimodal language models can interpret diagrams and generate structured outputs, their capacity to connect passive radio-frequency (RF) design intent, layout geometry, and electromagnetic behavior remains largely untested. To address this gap, we introduce RFBench, a simulator-grounded dataset and benchmark for passive RF layout design and understanding. The dataset contains 10,000 two-port planar layouts simulated using ADS Momentum, with each layout represented by editable geometric primitives, a raster image, a 16x16 occupancy grid, complex S-parameters at 201 frequency points, a str",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "7d1cf62765c510eb83e4",
-      "title": "Why Sub-4-Bit Vision CNNs Collapse and Where Mixed-Precision Recovery Stops",
-      "url": "https://arxiv.org/abs/2611.23445",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-19T05:00:00+00:00",
-      "summary": "arXiv:2611.23445v1 Announce Type: new \nAbstract: Deep vision models operating in resource-constrained environments depend heavily on low-bit quantization, yet compressing weights below 4 bits frequently induces catastrophic accuracy collapse. While mixed-precision recovery strategies aim to rescue accuracy by selectively retaining high-precision parameters, the fundamental mechanics of where and why these models collapse remain poorly understood. In this study, we systematically analyze the anatomy of quantization collapse across standard Vision CNNs (including ResNet and EfficientNet backbones) evaluated on the full 50,000-image ImageNet-1k ",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "c7c86e953df09c2329e9",
-      "title": "LusoClin: A Synthetic Clinical Note Dataset for Medical Information Retrieval in European Portuguese",
-      "url": "https://arxiv.org/abs/2611.23454",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-19T05:00:00+00:00",
-      "summary": "arXiv:2611.23454v1 Announce Type: new \nAbstract: Access to large-scale clinical text collections is crucial for advancing medical information retrieval research, including clinical note search, patient cohort identification, and domain-adapted retrieval models. However, real clinical notes are rarely available due to privacy regulations, which particularly limits progress for low-resource languages such as European Portuguese. We present LusoClin, a publicly released dataset of synthetic clinical notes in European Portuguese, created to support privacy-preserving research on clinical text retrieval. LusoClin was generated by pre-processing re",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "f7a3b0193b2bb179c7cb",
-      "title": "VeriMath: Human-in-the-Loop Generation and Verification of Curriculum-Aligned Mathematics Assessment Items",
-      "url": "https://arxiv.org/abs/2611.23456",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-19T05:00:00+00:00",
-      "summary": "arXiv:2611.23456v1 Announce Type: new \nAbstract: Automatic generation of mathematics assessment items is a growing area in educational artificial intelligence, yet classroom deployment remains challenging. Generated questions must satisfy multiple constraints: mathematical correctness, curriculum alignment, appropriate cognitive difficulty, and educator reviewability. While prior work has advanced text generation, reliable assessment authoring requires granular control over localized examination formats and expert educational judgment. To address this challenge, we present VeriMath, a generalized, human-in-the-loop framework for generating ri",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "e9d0bb428b5a9fc5ea67",
-      "title": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
-      "url": "https://arxiv.org/abs/2611.23476",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-19T05:00:00+00:00",
-      "summary": "arXiv:2611.23476v1 Announce Type: new \nAbstract: Autonomous AI agents pair a frozen base model with an editable harness of prompts, skills, tool rules, and memory. Recursive self-improvement (RSI) adapts this harness from experience without weight updates, yet self-editing without external graders often backfires: reflection and scalar scores conflate what an edit newly broke with what remains unsolved, causing local regressions, skill forgetting, and memory bloat. We introduce GUARD (Grader-free Unsupervised Environment Design [UED] with Adaptive Rule Distillation), a closed-loop framework for reference-free continual harness evolution. Our ",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "574f4671e61f3da42ad1",
-      "title": "Diagnostic Accuracy and Navigation Behavior of Vision-Language Model Agents Reading Emergency CT and MRI Examinations",
-      "url": "https://arxiv.org/abs/2611.23480",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-19T05:00:00+00:00",
-      "summary": "arXiv:2611.23480v1 Announce Type: new \nAbstract: Purpose. To evaluate the diagnostic accuracy and image navigation behavior of vision-language model (VLM) agents under varying exploration strategies. Materials and Methods. In this retrospective study, six VLMs read 100 emergency CT and MRI examinations published in a public archive (March 2025-August 2026) under four conditions (free navigation, navigation from a key slice, and all slices or key slices in a single request), twice each (4800 runs). Nine radiologists read 30 of those cases. A large language model judge validated against two radiologists graded the answers. Conditions were compa",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "e36f272acbd4b27f2348",
-      "title": "SpecLook: Speculating Where to Look for Fast and Reliable Agentic MLLMs",
-      "url": "https://arxiv.org/abs/2611.23483",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-19T05:00:00+00:00",
-      "summary": "arXiv:2611.23483v1 Announce Type: new \nAbstract: Agentic multimodal large language models (MLLMs) that think with images interleave reasoning with zoom-in tool calls. However, this sequential loop is slow, and its answers carry no reliability score. Prior speculation of tokens, reasoning steps, or answers keeps the loop, and answer speculation also accepts confident errors. We find that the loop mostly adds one zoom-in step, with which a small model is ahead of the agent on most splits. Our key insight is to speculate the agent's next observation, which, unlike a drafted answer, can be verified, corrected, and used to test the answer. We prop",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "0347d9048e9d5e3680cd",
-      "title": "BOS Summary: The First Token Matters",
-      "url": "https://arxiv.org/abs/2611.23508",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-19T05:00:00+00:00",
-      "summary": "arXiv:2611.23508v1 Announce Type: new \nAbstract: Large vision-language models (LVLMs) and language models (LLMs) often exhibit attention sinks, whereby particular positions, such as the beginning-of-sequence (BOS) token, receive a disproportionate share of attention. Under standard causal masking, however, the BOS query attends only to itself, so the representation that later tokens repeatedly access carries no information about the input. We introduce BOS Summary, a training-free inference-time method that repurposes this persistent pathway to carry input context. At a single transformer layer during prefill, BOS Summary relaxes the causal c",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "78c398a62bc503ec522c",
-      "title": "GRAFT: Execution-Guided Genetic Recombination for Agent Design",
-      "url": "https://arxiv.org/abs/2611.23509",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-19T05:00:00+00:00",
-      "summary": "arXiv:2611.23509v1 Announce Type: new \nAbstract: Automated agent design searches for executable architectures that improve LLM-based agent performance, with evolutionary methods using language-model crossover to recombine promising mechanisms for task decomposition, model coordination, and verification. This search, however, is typically guided by aggregate fitness alone, which hides the instance-level successes and failures behind each score. We introduce Execution Guided Genetic Recombination for Agent Design (GRAFT), which uses aggregate fitness for selection and survival and parent-specific execution evidence to guide semantic crossover w",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "ab4b2185aff25cbb3497",
-      "title": "BeFit: Shifting Complexity from Weights to Bernstein Activations for Resource-Constrained Sensing",
-      "url": "https://arxiv.org/abs/2611.23520",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-19T05:00:00+00:00",
-      "summary": "arXiv:2611.23520v1 Announce Type: new \nAbstract: Time-series sensing increasingly relies on neural networks, yet deployment on resource-constrained microcontrollers remains challenging. Aggressive model compression can reduce accuracy, while restricting weights to multiplication-free representations introduces further losses. We present BeFit, an end-to-end framework that shifts model capacity from weights to learnable Bernstein polynomial activations. BeFit (i) finds compact Bernstein-activated convolutional neural networks (BeCNNs) through hardware-aware neural architecture search and trains them via knowledge distillation; (ii) projects th",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "13ab5984ad8c8eee0abf",
-      "title": "FACET - Facet Aware Contrastive Embeddings for Traits- Big Five Estimation from Life Narratives",
-      "url": "https://arxiv.org/abs/2611.23560",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-19T05:00:00+00:00",
-      "summary": "arXiv:2611.23560v1 Announce Type: new \nAbstract: Personality is only weakly and inconsistently signaled by written language, and existing text-based methods typically combine language-model and psycholinguistic representations at the input or decision level. It remains open whether a more deliberate combination of the two views, and a decomposition of the prediction target, can recover more of the signal. We present a three-phase framework for estimating Big Five personality domain scores from life-narrative interview text. It encodes text and psycholinguistic features separately and combines them by concatenation or by a learned weighting, d",
       "importance": 2,
       "status": "PREPRINT"
     }
