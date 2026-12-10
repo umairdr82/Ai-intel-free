@@ -1,6 +1,127 @@
 {
-  "updated_at": "2026-12-09T12:49:44.980844+00:00",
+  "updated_at": "2026-12-10T04:11:42.426177+00:00",
   "stories": [
+    {
+      "id": "7508621543cf5c8ed5d1",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-10T01:36:41+00:00",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "24af17d4f6e9c01a9376",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "28093f77227eb7cb7696",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-09T19:14:53+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "3774a79705a1a522aeb1",
+      "title": "v2.19.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+      "source": "Anthropic SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-09T18:49:16+00:00",
+      "summary": "Features\n\n\napi: add async tools and Managed Agents custom tool policies\nAdds status on tool results, the wait_20261101 tool and capabilities.async_tools. Managed Agents gains async_tools on sessions and deployments, and permission_policy on custom tools.\n\n\napi: add Claude Tag Bundle repositories and plugins endpoints\n\n\napi: add compliance_api_in_use error for compliance settings updates\n\n\napi: add Connectors, Connector Requests and Connector Request Blocks to the Admin API\n\n\napi: add cryptanalysis refusal category\n\n\napi: add error codes for JSON value and document text limits\n\n\napi: add session error types for images and documents that an age",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "ecd6b38b3c564e5b8348",
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-09T18:29:37+00:00",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.\nThe post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "9aaa3714ce73d7126d38",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "43db9794c5546acd7bc5",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-09T17:04:49+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "8c408ba7c6bff1671f8d",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-09T17:01:50+00:00",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.\nThe post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "68198ff7b36f869132cc",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "8e6b1c07d0ac437b5810",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "d07834eb3d561c9210d3",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "9400d80eceb99f944179",
       "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
@@ -275,6 +396,17 @@
       "summary": "arXiv:2612.12159v1 Announce Type: new \nAbstract: Decision models combine fast predictions with strong classification performance, making them attractive as automated judges of model responses. We investigate whether their ability to select correct answers translates into reliable response verification. Across mathematics, reading comprehension, and symbolic reasoning tasks, we compare model performance in selecting correct answers from multiple-choice options with judging candidate responses to the same questions. We find that decision models frequently accept incorrect responses, even on questions they answer correctly in a multiple-choice s",
       "importance": 3,
       "status": "PREPRINT"
+    },
+    {
+      "id": "39b148bd8d8c41677030",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
     },
     {
       "id": "ca5273349a795b8efe2d",
@@ -4816,138 +4948,6 @@
       "source_type": "Preprint",
       "published_at": "2026-11-20T05:00:00+00:00",
       "summary": "arXiv:2611.25111v1 Announce Type: new \nAbstract: Data science workflows often require tools that presume non-trivial technical knowledge. Large language models (LLMs) reduce this barrier, but a gap remains between flexible general-purpose agents and statistically controlled pipelines. We introduce DSFlow, a LangGraph-based neuro-symbolic data-agent platform that combines reusable, LLM-selected skills with deterministic diagnostic guardrails. Skills provide extensible task knowledge. Symbolic validation can accept a proposed method, request clarification or replanning, override an unsuitable method, or supply a safe fallback. Regression and cl",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "d56a7ae412a776530ca7",
-      "title": "Calibrated Decision Rewards: Training Language Models with a Judge That Knows How Sure It Is",
-      "url": "https://arxiv.org/abs/2611.25135",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25135v1 Announce Type: new \nAbstract: Reinforcement learning (RL) can only teach a language model what its reward can recognize. Answer checkers are exact but need a reference answer; learned reward models and LLM judges work everywhere, but their scores are not probabilities. We study RLCDR (Reinforcement Learning from Calibrated Decision Rewards). An LLM converted into a decision model answers a typed question about a response (\"is the final answer correct?\", \"which step is the first error?\") with a probability distribution, read in one forward pass, debiased over option orders and calibrated with about a hundred labels. Training",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "528f4d1c82bd22be46e5",
-      "title": "EverydayBench: Evaluating Satisfactory Completion of Live User-Facing Digital Work",
-      "url": "https://arxiv.org/abs/2611.25146",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25146v1 Announce Type: new \nAbstract: Everyday digital tasks, from selecting products and planning trips to conducting research and creating artifacts, require AI agents to deliver useful outcomes rather than merely retrieve web information. Yet evaluating these outcomes on the live web is challenging, as a single request may admit multiple valid results, and changing web information can alter which results remain valid over time. Although existing benchmarks address aspects of this setting, they do not fully integrate predefined success criteria, current evidence verification, and deliverable-quality assessment for agent-selected ",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "85e593c2e5bbc81b1049",
-      "title": "A Verifier from the Past: Test-Time Compute for Time Series Foundation Models",
-      "url": "https://arxiv.org/abs/2611.25171",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25171v1 Announce Type: new \nAbstract: Test-time compute (TTC) improves language models by spending additional inference compute to generate, verify, and select among candidate outputs, but this recipe has not transferred directly to time series forecasting. A language model can verify a proof or vote across samples, but a forecaster must be causal; it cannot use future information to score a candidate. We propose Backtest-Gated Augmentation Averaging (BGAA), a TTC algorithm for time series forecasting that builds a causal verifier from the series's own history, using rolling-origin backtests to score structured views of the context",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "d7db2ba0559ff33cf054",
-      "title": "An AI-Powered Multiverse Analysis of Empirical Finance Research: Evidence from Reused Natural Experiments",
-      "url": "https://arxiv.org/abs/2611.25184",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25184v1 Announce Type: new \nAbstract: Empirical finance research often reuses natural experiments to study other outcomes, raising concerns about multiple testing and publication bias. We use AI agents to run a multiverse analysis of 324 papers that reuse 13 natural experiments. The agents rebuild the data, reproduce each paper's main estimate and re-estimate it across grids totaling 62,409 estimated defensible specifications. Based on the reproductions and the specification grids, we develop measures of empirical robustness. We reproduce 42% of the main estimates of claims with a signed effect under the papers' own specifications.",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "18b6ec3bfe3653cd04da",
-      "title": "When AI Analysts Disagree: Agentic Multiverse Analysis and the Robustness of Empirical Research",
-      "url": "https://arxiv.org/abs/2611.25198",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25198v1 Announce Type: new \nAbstract: Every empirical analysis on observational data rests on dozens of defensible analytical choices (\"forks\") that its readers cannot see. We develop an agentic multiverse analysis (AMA) framework that makes a conclusion's sensitivity to those choices visible at scale, and we position it as a decision-support instrument for human experts. A pilot study first deploys 150 autonomous AI coding agents on one dataset and one set of research questions and finds that they disagree through the same defensible methodological choices human analysts make, though over a narrower range. AI peer review leaves th",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "d76f183a671bea4f6f55",
-      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
-      "url": "https://arxiv.org/abs/2611.25214",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25214v1 Announce Type: new \nAbstract: Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence. These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration. To this end, we propose Epistemic Compass (EpiCompass), a plug-and-play scaffold that maintains this state ",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "6bda1c3b9beaf2359a86",
-      "title": "MKA: Evaluating Multimodal Knowledge Agents on end-to-end professional tasks",
-      "url": "https://arxiv.org/abs/2611.25228",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25228v1 Announce Type: new \nAbstract: We introduce the Multimodal Knowledge Agent (MKA) benchmark, which measures how well autonomous agents perform end-to-end professional knowledge work that depends on visual understanding. Each task requires an agent to extract and combine information from multiple visually dense files, such as CAD blueprints, electronics schematics, radiographs, complex charts and geospatial maps, and to produce a standalone deliverable in .xlsx, .pptx, .pdf, .docx, .html or .png format. Existing benchmarks leave this capability largely untested: removing image-viewing tools leaves Gemini 4 Carbon's score on GD",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "d51fefadf85b2078b3ee",
-      "title": "A Neurosymbolic Multimodal Framework for 30-Day Diabetic Readmission Prediction: Integrating Structured EHR Data, Dense Clinical Embeddings, and Knowledge-Grounded Symbolic Extraction",
-      "url": "https://arxiv.org/abs/2611.25236",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25236v1 Announce Type: new \nAbstract: Unplanned 30-day readmissions among patients with diabetes mellitus impose a substantial clinical and economic burden, yet most predictive models use only structured electronic health record (EHR) data and ignore free-text clinical notes, which often contain code-mixed Hindi-English (Hinglish) phrasing and negation that general-purpose language models parse unreliably. We propose a neurosymbolic multimodal framework evaluated on the public Diabetes 130-US Hospitals dataset (101,766 encounters; 71,518 patients) with a patient-level grouped 80/20 split. Three streams are fused: engineered structu",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "f7f35076ce4ca3e0af6c",
-      "title": "MS-Point: Multi-Modal Hierarchical Spectral Learning for Point Cloud Understanding",
-      "url": "https://arxiv.org/abs/2611.25282",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25282v1 Announce Type: new \nAbstract: Point-image alignment learns useful object representations, but different local feature patterns can produce the same pooled descriptor and receive the same alignment signal. We introduce MS-Point, a cross-modal pretraining framework that directly supervises intermediate point features and their neighborhood responses. At selected encoder stages, we compute neighborhood averages and residuals before pooling and align their branch descriptors with image features. Branch-level objectives align each representation with its visual target, while cross-level consistency and adaptive fusion coordinate",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "f4525f014eaba5306181",
-      "title": "Pandora's Toolbox Or Why Agent Safety Cannot Be Verified",
-      "url": "https://arxiv.org/abs/2611.25325",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25325v1 Announce Type: new \nAbstract: Present artificial intelligence agents are constructed by means of a coupling between a fixed language model with a general computing device. We show that this coupling makes safety undecidable. In particular, we show that given some dangerous program, no algorithm can predict whether an agent will run such a program that is semantically equivalent. In general, guardrails, blacklists, whitelists and certifications can only lead to imperfect safety solutions. Under finite constraints (bounded context, values and running time) safety is decidable but still intractable. Specifically, the problem i",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "842ad620ab89df74f8e4",
-      "title": "Pro$^2$ Agent: Scientific Problem Probing for Autonomous AI R&D",
-      "url": "https://arxiv.org/abs/2611.25357",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25357v1 Announce Type: new \nAbstract: Large language model (LLM) agents can now autonomously conduct AI research by writing code and running experiments. They typically do so by iteratively optimizing a codebase, while ignoring the problem structure behind the task. This formulation is effective on simpler tasks, but on difficult problems it often gets stuck in the wrong solution region because the agent never explicitly represents its understanding of the problem. We introduce Pro$^2$ Agent, which shifts the primary state of autonomous AI research from a codebase state to a Problem State: an explicit structure of what problems pre",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "b85c9d5d35c5c0485c8b",
-      "title": "AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?",
-      "url": "https://arxiv.org/abs/2611.25360",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "summary": "arXiv:2611.25360v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly used not only to power AI agents but also to build them. While many benchmarks assess the quality of LLM- powered agents, few ascertain how good LLMs are at building them. To this end, we introduce AppSci-Bench, where we construct a setting akin to how human Applied Scientists build agents for businesses - through eliciting task requirements from stakeholders, exploring the business's infrastructure, and scientifically improve the target agent by designing experiments and internal benchmarks. AppSci-Bench features seven realistic domains - five new ",
       "importance": 3,
       "status": "PREPRINT"
     }
