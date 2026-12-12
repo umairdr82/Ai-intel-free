@@ -1,14 +1,69 @@
 {
-  "updated_at": "2026-12-11T10:17:45.826170+00:00",
+  "updated_at": "2026-12-12T04:14:39.946340+00:00",
   "stories": [
+    {
+      "id": "81271cf7d68824afcdc8",
+      "title": "v3.67.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-11T19:46:27+00:00",
+      "summary": "3.67.0 (2026-12-11)\nFeatures\n\napi: add GPT-6.3 Astra to Responses and Chat Completions (ecdc740)\napi: add hosted and client-side video reads (ecdc740)\napi: add organization and project text watermarking settings (#4398) (9a64cf7)\napi: add persistent reasoning and clock tools to Responses (ecdc740)\napi: add Responses audio inputs and WebSocket audio buffering (ecdc740)\napi: add three Healthcare models for Responses (ecdc740)\napi: expose image model IDs in responses (#4391) (5c20f8b)\n\nChores\n\napi: clarify invite roles and image context compression (#4390) (2441cae)\napi: fix the Ruby ChatKit thread deletion example (#4388) (f808e42)\napi: mask th",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "c530ccf1893932c2fbed",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "0ccddec4cba8231cf3ea",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "source": "Google Research",
+      "source_type": "Official",
+      "published_at": "2026-12-11T17:00:02+00:00",
+      "summary": "Health & Bioscience",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "c7e5fbfad4d2aeeec205",
       "title": "v0.40.22",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
       "source": "Ollama",
       "source_type": "Release",
-      "published_at": "2026-12-11T05:31:13+00:00",
-      "summary": "What's Changed\n\nrenderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178\ninkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127\nmlxrunner: persist inactive conversation caches by @dhiltgen in #19745\nllm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #20157\n\nFull Changelog: v0.40.21...v0.40.22-rc0",
+      "published_at": "2026-12-11T15:53:01+00:00",
+      "summary": "Conversation paging\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.\nPaging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free. To change the size, expiration, or location, or to turn paging off, see the FAQ.\nDeepSeek V4.1 Flash\nDeepSeek's deepseek-v4.1-flash is now supported locally in Ollama on Apple hardware. It",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "c15bef7450e2c4bc4043",
+      "title": "Patch release v5.27.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "source": "Transformers",
+      "source_type": "Release",
+      "published_at": "2026-12-11T15:39:17+00:00",
+      "summary": "Patch release v5.27.1\nThis patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:\n\nKeep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec\nMove Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif\nPass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (#51756) by @qgallouedec\nFix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "34c9d7b5e73b0d86ce30",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "source_type": "Official",
+      "published_at": "2026-12-11T14:59:34+00:00",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -295,6 +350,39 @@
       "source_type": "Official",
       "published_at": "2026-12-11T02:00:19+00:00",
       "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. \nMicrosoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. \nExplore seven Microsoft papers selected for oral presentation.\nThe post Research Shaping the Future of AI: Microsoft at ",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "e81222d1930030d56abf",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "3b891474f1ec041d53fe",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "5232e4b68b587092bc7d",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary": "",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -4862,94 +4950,6 @@
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
       "importance": 3,
       "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "dbf3279a2f3448f95b8e",
-      "title": "v0.40.18",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
-      "source": "Ollama",
-      "source_type": "Release",
-      "published_at": "2026-11-24T08:27:44+00:00",
-      "summary": "What's Changed\n\nmlx: fuse Inkling residual mixing on Metal by @dhiltgen in #19808\nmlxrunner: share tensor helpers and model setup across architectures by @jaingaurav in #19805\nllama.cpp: version bump b12651 + remove jetpack5 support by @pdevine in #19865\ninkling2: faster Metal decode, prefill and draft rounds by @dhiltgen in #19843\n\nFull Changelog: v0.40.17...v0.40.18-rc0",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "1cdf59f1ac445bbbc5e0",
-      "title": "SAMA: Training-Free Consensus Ridge Tracking for Camera-Based Heart Rate on Five Public Datasets",
-      "url": "https://arxiv.org/abs/2611.28185",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "summary": "arXiv:2611.28185v1 Announce Type: new \nAbstract: Remote photoplethysmography (rPPG) is usually benchmarked by one heart rate per video, a figure that hides the short windows in which a tele-consultation would actually read the pulse. We present SAMA, a training-free estimator that (i) forms a quality-weighted consensus of POS and CHROM chrominance spectra, (ii) discounts frequencies occupied by pulse-free references derived from the same frames (frame motion, skin-mask geometry and background brightness), (iii) follows the heart rate through time with a Viterbi ridge under a random-walk prior, and (iv) returns a track-filtered, amplitude-norm",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "0e3d07fa06badaa4423f",
-      "title": "torchtsetlin: Fast, Interpretable Tsetlin Machines for PyTorch",
-      "url": "https://arxiv.org/abs/2611.28195",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "summary": "arXiv:2611.28195v1 Announce Type: new \nAbstract: The Tsetlin machine learns propositional rules with teams of Tsetlin automata that are driven by reward and penalty rather than gradients, so its models are interpretable by construction and cheap to evaluate. Its software, however, consists of C and CUDA kernels behind scikit-learn-style wrappers that sit outside the deep learning ecosystem. torchtsetlin implements the Tsetlin machine family as ordinary PyTorch modules: vanilla and weighted, coalesced, regression, convolutional over sequences, images and volumes, and dense per-pixel segmentation. The automata are a tensor buffer, so a model mo",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "2e38a12c5c074bb77324",
-      "title": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment",
-      "url": "https://arxiv.org/abs/2611.28197",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "summary": "arXiv:2611.28197v1 Announce Type: new \nAbstract: Coding agents can translate 3D measurements into CAD geometry, but reconstructing engineering models for the built environment demands semantic interpretation and consistent construction constraints beyond surface fitting. We formulate scene-level Scan-to-BIM (Building Information Modeling) as an agentic 3D coding task and introduce S2Bench, comprising public and proprietary scans of 128 real-world scenes across five domains, paired with expert-curated reference models spanning diverse spatial scales. A shared framework lets agents measure scans in Python, build class-labeled components in a li",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "4a7944a6b20a53a7738d",
-      "title": "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay",
-      "url": "https://arxiv.org/abs/2611.28202",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "summary": "arXiv:2611.28202v1 Announce Type: new \nAbstract: Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. We find that much of this gap lies in the harness, which decides what the model sees, what it remembers, and how its outputs become actions over time. Existing harnesses such as VISTA improve the first two, yet turn each model call into at most one action, so the agent acts only as often as its model thinks. We introduce AutoPILOT, which changes the third: in each model call, the model can send a primitive action, start an open-loop macro, or write a closed-loop controller ",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "f03f6c4a2d950efa045d",
-      "title": "FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling",
-      "url": "https://arxiv.org/abs/2611.28239",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "summary": "arXiv:2611.28239v1 Announce Type: new \nAbstract: Advances in large language models (LLMs) have expanded their role in high-value productivity tasks, including financial analysis and modeling, while enabling models to play an increasingly active role in their own improvement. This motivates two complementary lines of inquiry: can financial modeling capabilities provide a foundation for model self-evolution, and can self-evolution, in turn, advance financial capabilities? We introduce FinEvo, a self-evolution framework that integrates autonomous experience construction with financial capability improvement. FinEvo prepares financial models, ite",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "5f8e1aab0c8b394effd3",
-      "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
-      "url": "https://arxiv.org/abs/2611.28244",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "summary": "arXiv:2611.28244v1 Announce Type: new \nAbstract: Autoresearch agents, which autonomously design, run, and refine experiments, are accelerating scientific progress, particularly in AI research. However, existing agents rely on harnesses that combine multiple mechanisms, making it difficult to determine how individual components contribute to performance. We systematically study harness design for long-horizon, self-evolving autoresearch agents along two dimensions: context management, which determines what an agent retains from its past attempts, and skill management, which governs how it stores and reuses lessons from those attempts. Across M",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "47de7298e5588893cca5",
-      "title": "A Nepali-Accented English Evaluation Dataset for Automatic Speech Recognition",
-      "url": "https://arxiv.org/abs/2611.28263",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "summary": "arXiv:2611.28263v1 Announce Type: new \nAbstract: Automatic speech recognition (ASR) systems perform strongly on native-English benchmarks, yet their accuracy degrades sharply when the input speech comes from under represented non-native accents. Nepali-accented English is particularly under-served: existing resources either focus on native Nepali speech, cover broader multi-accent settings without dedicated Nepali evaluation, or provide only limited Nepali-accent coverage. This paper presents a Nepali-accented English evaluation dataset designed to support robust ASR benchmarking under accent mismatch. The corpus was collected through a web-b",
-      "importance": 2,
-      "status": "PREPRINT"
     }
   ],
   "sources_checked": 13
