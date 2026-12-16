@@ -1,14 +1,80 @@
 {
-  "updated_at": "2026-12-16T06:35:31.084819+00:00",
+  "updated_at": "2026-12-16T17:59:10.416760+00:00",
   "stories": [
     {
+      "id": "8b3ae0f2ad6b956884fe",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-16T17:31:44+00:00",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "990e4293210f4f12732c",
+      "title": "v2.22.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+      "source": "Anthropic SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-16T16:42:17+00:00",
+      "summary": "Features\n\n\napi: add IAM user and root user caller types for Amazon Bedrock\n\n\napi: add plugin IDs to organization plugin analytics\n\n\napi: add support for telemetry destinations outside beta\n\n\napi: remove deprecated fields from beta telemetry destinations\nThe beta telemetry destinations resource no longer sends a beta value by default and has the same fields as the generally available API.\nRead last_error, last_error_at and last_success_at under delivery_health.traces instead of directly under delivery_health. The API's response to a delete has telemetry_destination_id instead of id.\n\n\nbedrock: support token counting on the Bedrock client\n\n\nBug",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "ec20092f3711ddfada3f",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "source_type": "Official",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "ebba7d7b1d91adf38a1c",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "b274f631b75044d1dbb7",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "87a9042ed433ba7f7c65",
+      "title": "v3.71.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-16T06:52:09+00:00",
+      "summary": "3.71.0 (2026-12-16)\nFeatures\n\napi: manage organization webhook endpoints (#4431) (4084de6)\n\nBug Fixes\n\napi: correct model choices in request documentation (#4428) (d0aebdd)\n\nChores\n\napi: clarify when a transcription update disables turn detection (#4430) (aa3cbbc)",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
       "id": "9c7bb4d79a1a639c1ac1",
-      "title": "v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)",
+      "title": "v0.40.23",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
       "source": "Ollama",
       "source_type": "Release",
-      "published_at": "2026-12-16T06:11:28+00:00",
-      "summary": "ci: install Windows dependencies from the runner temp dir\n\nWindows refuses to delete a file that a lingering installer child still\nhas open, which flaked the Windows build on its cleanup step. Download to\n$env:RUNNER_TEMP instead and leave the file for the runner to discard.\n\nci: export release payloads with the tar exporter\n\nThe local exporter deadlocks on large trees (moby/buildkit#2950,\ntonistiigi/fsutil#282): the amd64 archive stalls at \"copying files\" with\nno progress and no error. The tar exporter is a single stream, so export\na tar and unpack it into dist/.",
+      "published_at": "2026-12-16T06:47:07+00:00",
+      "summary": "What's Changed\n\ndocs: add 5 additional errors and improve context by @anra8571 in #20368\nmlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343\ndocs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218\ndocs: adding Teams documentation by @anra8571 in #20395\ndocs: adding Audio capability page by @anra8571 in #20369\nmlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340\ngemma4: support Nemotron Bolt by @pdevine in #20464\nsurface failed llama-server streams by @milennalim in #20107\nmlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next spars",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -306,6 +372,39 @@
       "source_type": "Release",
       "published_at": "2026-12-16T01:52:35+00:00",
       "summary": "3.70.0 (2026-12-16)\nFeatures\n\napi: add agent session budget warning event (#4427) (9007279)\napi: add gpt-6.3-astra-law to Responses models (#4417) (2119cf4)\napi: filter agent sessions by fleet (#4425) (5e953c8)\napi: support image results in web search (#4416) (80da6b4)\napi: support prompt cache breakpoints for video inputs (#4421) (81866b1)\n\nChores\n\napi: clarify session review field (#4424) (696cc5e)\napi: clarify when the API stores chat completions (#4422) (5f4cf5d)\ndeps-dev: bump the python-maintenance group across 1 directory with 4 updates (#4414) (b85ba3d)\ndeps: bump actions/setup-node from 7.1.0 to 7.2.0 (#4410) (3d0a2e1)\ndeps: bump ast",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "b9e09e746230010f2793",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "620dd4cd8a62a45fc010",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "21f8014500f758da6189",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "summary": "",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -805,17 +904,6 @@
       "status": "PRIMARY SOURCE"
     },
     {
-      "id": "0bc13771c62be15038b9",
-      "title": "v0.40.23",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
-      "source": "Ollama",
-      "source_type": "Release",
-      "published_at": "2026-12-14T20:48:44+00:00",
-      "summary": "What's Changed\n\ndocs: add 5 additional errors and improve context by @anra8571 in #20368\nmlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343\ndocs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218\ndocs: adding Teams documentation by @anra8571 in #20395\ndocs: adding Audio capability page by @anra8571 in #20369\nmlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340\ngemma4: support Nemotron Bolt by @pdevine in #20464\nsurface failed llama-server streams by @milennalim in #20107\nmlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next spars",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
       "id": "b739d6df33666a7be4ae",
       "title": "v2.21.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
@@ -834,6 +922,17 @@
       "source_type": "Official",
       "published_at": "2026-12-14T20:00:00+00:00",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "0bc13771c62be15038b9",
+      "title": "v0.40.23-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-14T19:57:38+00:00",
+      "summary": "llama.cpp: version bump b13269 (#20489)",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -4851,105 +4950,6 @@
       "summary": "arXiv:2611.38363v1 Announce Type: new \nAbstract: Autonomous LLM research agents now write code, run experiments, and draft reports end to end, yet post-hoc audits reveal widespread numerical and methodological defects missed by standard AI review. Artifact- existence checks verify file presence without inspecting calculation bugs or unlogged statistics. Running frontier LLM auditors on every iteration is costly, and non-paired evaluations confound reviewer capability with execution drift. We present VeriLoop, an efficient dual-layer governance harness pairing a stdlib-only deterministic core (claim ledger, signed numerical provenance, Python ",
       "importance": 3,
       "status": "PREPRINT"
-    },
-    {
-      "id": "a5031b63a04dddd83eb3",
-      "title": "Margin-Gated Cascade Reranking: Does Per-Query Depth Selection Beat a Fixed Top-k?",
-      "url": "https://arxiv.org/abs/2611.38368",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "summary": "arXiv:2611.38368v1 Announce Type: new \nAbstract: Strong cross-encoder rerankers are expensive, which motivates applying them only to as many candidates as each query needs. We study a simple training-free instance of this idea, margin-gated cascade reranking (MGCR): a cheap cross-encoder scores 50 candidates, and a strong cross-encoder re-sorts a top prefix whose length is set per query by the first large gap in the cheap scores. We evaluate it on SciFact, NFCorpus, and FiQA with lexical and dense first stages. At its default setting MGCR uses 14-17x fewer strong-reranker calls than reranking all 50 candidates, with 4.5-5.0x lower modelled re",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "f905498e46960493d6cb",
-      "title": "Interpretable EEG Microstates: Improving Modified K-Means Temporal Dynamics with a Recurrent, Person-Specific Variational Deep Embedding",
-      "url": "https://arxiv.org/abs/2611.38379",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "summary": "arXiv:2611.38379v1 Announce Type: new \nAbstract: Electroencephalographic (EEG) microstates are the elemen- tary units of large-scale cortical dynamics, but the standard method, Modified K-Means, returns only a hard label per frame and offers no representation to inspect. A generative deep embedding, the Convolu- tional Variational Deep Embedding model (Conv-VADE), learns mi- crostate templates jointly with a continuous latent space. The current study asks whether Conv-VADE reproduces the established temporal dynamics of microstate sequences while providing an organised, tempo- rally structured latent representation that the geometric baseline",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "10d2162787d225ebcdd5",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face",
-      "source_type": "Official",
-      "published_at": "2026-11-30T22:15:02+00:00",
-      "summary": "",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "76006c920dd9966c85c0",
-      "title": "v3.61.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
-      "source": "OpenAI SDK",
-      "source_type": "Release",
-      "published_at": "2026-11-30T21:21:41+00:00",
-      "summary": "3.61.0 (2026-11-30)\nFeatures\n\napi: deprecate Evals and saved prompt references (#4351) (d46cf5b)\n\nBug Fixes\n\nhonor module base URL changes for WebSocket connections (#4319) (3146a6d)\nrecheck browser cancellation after approval callbacks (#4322) (0633d4f)\n\nPerformance Improvements\n\nverify webhook signatures in chunks (#4324) (0d74230)\n\nChores\n\ndeps-dev: bump pydantic from 1.10.26 to 2.14.3 (#4314) (1da66c4)\ndeps: bump actions/create-github-app-token from 3.3.0 to 3.4.0 (#4345) (e9d2ce6)\ndeps: bump astral-sh/setup-uv from 10.3.3 to 10.4.0 (#4347) (06d1f4d)\ndeps: bump openai/codex-action from 1.13 to 1.14 (#4346) (0c1b4e7)\ndeps: bump the codeql ",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "8bc12d7dba533aedfe60",
-      "title": "v2.15.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
-      "source": "Anthropic SDK",
-      "source_type": "Release",
-      "published_at": "2026-11-30T19:30:21+00:00",
-      "summary": "Features\n\napi: add api_key_requester_unconfirmed error code to the Admin API\napi: add error codes for cost report size limits\napi: add the user_profile_cleared error code to workspace updates\n\nBug Fixes\n\n\nclient: tighten argument checks in structured output helpers\n\n\ncredentials: refresh after a 401 even if a hook changes the Authorization header\nA 401 now also drops the cached token when max_retries=0, so the next call refreshes it.\n\n\ncredentials: stop processes sharing one login from refreshing each other's tokens in a loop\n\n\nChores\n\napi: remove retired Claude Sonnet 4.5 models\ndocs: clarify which speed needs the fast mode beta header\ndocs:",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "1d9c27bcf31d58dcf0ef",
-      "title": "Bringing climate risk into focus with GenFocal",
-      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-      "source": "Google Research",
-      "source_type": "Official",
-      "published_at": "2026-11-30T19:25:53+00:00",
-      "summary": "Climate & Sustainability",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "38e7f0747aa5534c86ff",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "source": "GitHub AI",
-      "source_type": "Official",
-      "published_at": "2026-11-30T17:30:00+00:00",
-      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "b972b6e5c46914ab28ab",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "source": "GitHub AI",
-      "source_type": "Official",
-      "published_at": "2026-11-30T17:30:00+00:00",
-      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "b87677b6ad6745b13bf9",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-      "source": "Microsoft Research",
-      "source_type": "Official",
-      "published_at": "2026-11-30T17:00:54+00:00",
-      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery.\nThe post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
     }
   ],
   "sources_checked": 13
