@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-16T17:59:10.416760+00:00",
+  "updated_at": "2026-12-17T00:09:25.156022+00:00",
   "stories": [
+    {
+      "id": "d43fb9f901ee73c09ce8",
+      "title": "v0.40.23",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-16T23:54:15+00:00",
+      "summary": "What's Changed\n\ndocs: add 5 additional errors and improve context by @anra8571 in #20368\nmlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343\ndocs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218\ndocs: adding Teams documentation by @anra8571 in #20395\ndocs: adding Audio capability page by @anra8571 in #20369\nmlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340\ngemma4: support Nemotron Bolt by @pdevine in #20464\nsurface failed llama-server streams by @milennalim in #20107\nmlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next spars",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "388d19149017c705c710",
+      "title": "v3.72.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-16T22:29:46+00:00",
+      "summary": "3.72.0 (2026-12-16)\nFeatures\n\napi: expose agent session outcome status (#4426) (43ed97a)\napi: support agent session outcome commands and events (#4435) (5a4c302)",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "266182f0f7259897ff90",
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "source": "Google Research",
+      "source_type": "Official",
+      "published_at": "2026-12-16T21:50:44+00:00",
+      "summary": "Earth AI",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "44308d3a7209351ddfdb",
+      "title": "v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-16T20:31:46+00:00",
+      "summary": "Loading weights can retain the same data in the filesystem cache and\nin MLX buffers. Near capacity, the extra copy can drive macOS into\nmemory compression before inference starts.\nUse the Metal working-set limit and host memory headroom to select\naligned uncached reads for large weight blobs. Use buffered reads\nwhen the estimated budget can cover both copies.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "f2fa605e58ec3ccf4577",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "source_type": "Official",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "cbbcda11c76e8501c9d8",
+      "title": "v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-16T19:56:31+00:00",
+      "summary": "api: preserve nested tool argument order\n\nPreserve nested JSON object order when tool arguments are decoded, edited,\nand replayed in history. Found while testing inkling-2-mini, where ordering\naffects publisher-compatible prompts.\nRetain mutable values and existing scalar/error semantics. Add SDK replay,\nllama-server, parser/renderer, and fuzz coverage.\nNested decoding now takes a second traversal; end-to-end testing found no\nTTFT, completion-time, or TPS regression.\n(cherry picked from commit 7ca2994)\n\nFix tool calls rendering integer arguments as decimals\n\nJSON tool arguments such as 1 could be rendered as 1.0, changing what the model sees.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "8b3ae0f2ad6b956884fe",
       "title": "How to use evals to make GitHub Copilot more effective",
@@ -69,12 +135,12 @@
     },
     {
       "id": "9c7bb4d79a1a639c1ac1",
-      "title": "v0.40.23",
+      "title": "v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
       "source": "Ollama",
       "source_type": "Release",
-      "published_at": "2026-12-16T06:47:07+00:00",
-      "summary": "What's Changed\n\ndocs: add 5 additional errors and improve context by @anra8571 in #20368\nmlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343\ndocs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218\ndocs: adding Teams documentation by @anra8571 in #20395\ndocs: adding Audio capability page by @anra8571 in #20369\nmlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340\ngemma4: support Nemotron Bolt by @pdevine in #20464\nsurface failed llama-server streams by @milennalim in #20107\nmlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next spars",
+      "published_at": "2026-12-16T06:11:28+00:00",
+      "summary": "ci: install Windows dependencies from the runner temp dir\n\nWindows refuses to delete a file that a lingering installer child still\nhas open, which flaked the Windows build on its cleanup step. Download to\n$env:RUNNER_TEMP instead and leave the file for the runner to discard.\n\nci: export release payloads with the tar exporter\n\nThe local exporter deadlocks on large trees (moby/buildkit#2950,\ntonistiigi/fsutil#282): the amd64 archive stalls at \"copying files\" with\nno progress and no error. The tar exporter is a single stream, so export\na tar and unpack it into dist/.",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -414,7 +480,7 @@
       "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
       "source": "Google Research",
       "source_type": "Official",
-      "published_at": "2026-12-15T20:59:02+00:00",
+      "published_at": "2026-12-15T20:59:00+00:00",
       "summary": "Algorithms & Theory",
       "importance": 3,
       "status": "PRIMARY SOURCE"
@@ -4883,72 +4949,6 @@
       "published_at": "2026-12-01T05:00:00+00:00",
       "summary": "arXiv:2611.38294v1 Announce Type: new \nAbstract: Recursive self-improvement asks AI systems to make research progress that later rounds can build on. We call the unit of such progress a verified research step: an improvement over a specific prior method, made under a frozen protocol and confirmed by an evaluator that runs the submitted code. This report asks whether the literature can supply tasks for such steps in quantity, whether current agents can take them, and what confirming a step requires. When a later paper on the same task and benchmark cites an earlier one and names a limitation of it, the later paper can serve as a hidden referen",
       "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "07277db4d17ffc943aae",
-      "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
-      "url": "https://arxiv.org/abs/2611.38305",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "summary": "arXiv:2611.38305v1 Announce Type: new \nAbstract: Risk negotiations require stakeholders to translate heterogeneous, plain-text arguments into agreements that balance conflicting interests, yet these agreements are not necessarily checked against more formal benchmarks. We present a large language model (LLM)-based pipeline that links natural-language negotiation to benchmarks from game theory. The pipeline (i) derives stakeholder preference profiles from public statements made during public preliminary discussions using structured output extraction with LLMs and constrained Monte Carlo sampling, (ii) identifies the minimal profile adjustment ",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "4a239312a1b8b7ec6345",
-      "title": "Searching Beyond the Data: Value-Function Exploitation and the Cost of Staying on Support in MOBA Drafting",
-      "url": "https://arxiv.org/abs/2611.38323",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "summary": "arXiv:2611.38323v1 Announce Type: new \nAbstract: Search over a learned value function can find the value function's mistakes in states the data barely cover. We measure this in drafting for Heroes of the Storm, using 1.94 million logged drafts. Monte Carlo tree search over a learned win-probability model does leave the data: 63% of its teams contain a three-hero combination that humans played together fewer than 25 times, against 5% of human teams. Yet on 260,539 later real games, the model is no more wrong on rare teams than on common ones; its main measured error is a winner's curse of about 1.4 points on the teams it likes most. In simulat",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "34aed5a379b78cd244ae",
-      "title": "Drafting for the Players: Player-Aware Values and Proposals for MOBA Draft Search",
-      "url": "https://arxiv.org/abs/2611.38325",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "summary": "arXiv:2611.38325v1 Announce Type: new \nAbstract: A draft model for a multiplayer online battle arena game is a learned value function that scores a draft by its chance of winning, and a search drafter picks heroes by optimizing it. On 84,658 ranked Heroes of the Storm games from a later, untouched patch, adding the ten players raises accuracy from 57.2% to 62.7%. We score drafters by the players' later real results on the heroes each drafter gives them. Search over a hero-only value shows no detected gain over one-step greedy drafting, and adding the players to the value alone loses 3.3 points to player-aware greedy, because the candidate her",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "38cf71668ebcd5f91edb",
-      "title": "Generative AI and Advanced Analytics for Financial Modeling, Valuation and Strategic Decision-Making",
-      "url": "https://arxiv.org/abs/2611.38337",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "summary": "arXiv:2611.38337v1 Announce Type: new \nAbstract: This paper aimed at reviewing the new role of Generative Artificial Intelligence (GAI) and advanced analytics in financial modelling, valuation and strategic decision-making. It also examined the transformative effects of GAI on predictive accuracy, effectiveness and efficiency of decisions, and governance in corporate and investment finance. A systematic literature review was conducted following the PRISMA guidelines, databases employed included Scopus, Web of Science, ScienceDirect, and Google Scholar. The inclusion criteria was set based on the peer-reviewed publications published in 2022-20",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "cf709b53655201d4ac76",
-      "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
-      "url": "https://arxiv.org/abs/2611.38349",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "summary": "arXiv:2611.38349v1 Announce Type: new \nAbstract: When probing the activations of a Large Language Model (LLM), several design decisions arise. Besides the probe design itself, one must choose which layer(s) and token position(s) to probe. These choices are often made heuristically or through expensive sweeps over candidate layers and positions, and to our knowledge, no method yet predicts the decodability of a signal directly from the activations. We take a step in this direction by introducing J-Lens loudness, a new application of the Jacobian lens (J-Lens) that guides these choices without labels or probe training. We represent a signal of ",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "7fc93527494e2be080ab",
-      "title": "VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research",
-      "url": "https://arxiv.org/abs/2611.38363",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "summary": "arXiv:2611.38363v1 Announce Type: new \nAbstract: Autonomous LLM research agents now write code, run experiments, and draft reports end to end, yet post-hoc audits reveal widespread numerical and methodological defects missed by standard AI review. Artifact- existence checks verify file presence without inspecting calculation bugs or unlogged statistics. Running frontier LLM auditors on every iteration is costly, and non-paired evaluations confound reviewer capability with execution drift. We present VeriLoop, an efficient dual-layer governance harness pairing a stdlib-only deterministic core (claim ledger, signed numerical provenance, Python ",
-      "importance": 3,
       "status": "PREPRINT"
     }
   ],
