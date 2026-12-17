@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:57:15.870340+00:00",
+  "updated_at": "2026-12-17T13:12:38.857291+00:00",
   "stories": [
     {
       "id": "3da19c99a488835cff20",
@@ -284,6 +284,17 @@
       "source_type": "Release",
       "published_at": "2026-12-17T04:25:36+00:00",
       "summary": "Nemotron 3.5 Decision 8B\nNVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.\nollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\"\n\nClef 2\nCloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download.\nollama run clef-2 \"Invoice from Acme: total 1,250 USD, status overdue",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "a9e79e8ade0e86345d99",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -4937,17 +4948,6 @@
       "source_type": "Official",
       "published_at": "2026-12-02T00:00:00+00:00",
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "8fe571ad384ef01f083e",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "source": "Hugging Face",
-      "source_type": "Official",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "summary": "",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     }
