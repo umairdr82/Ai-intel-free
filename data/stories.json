@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-17T13:12:38.857291+00:00",
+  "updated_at": "2026-12-17T18:27:55.565026+00:00",
   "stories": [
+    {
+      "id": "ee706ac258555a120e84",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "87588e29dd0215bb9508",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "c55ac896ce09b9587d80",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "summary": "EmbeddingGemma for Biomedicine",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "e5453592470cc1dfb238",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "5780ebee5f59eacf55d8",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "summary": "Scrolling collage of various artistic works",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "3da19c99a488835cff20",
       "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
@@ -295,6 +350,28 @@
       "source_type": "Official",
       "published_at": "2026-12-17T00:00:00+00:00",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "995fb32450b59999efcb",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "41ca1e71c1d1023b9e2c",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -4873,83 +4950,6 @@
       "summary": "arXiv:2612.00503v1 Announce Type: new \nAbstract: Current fact-checking benchmarks evaluate systems as if every claim has a single correct label, even when the claim is vague, underspecified, or supported by conflicting evidence. Our position is that this practice is not merely incomplete but actively misleading. It rewards systems for matching benchmark labels while ignoring whether the verification task was well-posed in the first place. We argue that ambiguity must be evaluated explicitly, not hidden inside accuracy and F1 score. To support this position, we introduce an ambiguity-aware evaluation framework and pilot experiments that first ",
       "importance": 2,
       "status": "PREPRINT"
-    },
-    {
-      "id": "1516c44e0e85458b7154",
-      "title": "v0.40.20-rc1",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
-      "source": "Ollama",
-      "source_type": "Release",
-      "published_at": "2026-12-02T02:51:56+00:00",
-      "summary": "MLX: version bump (#20088)",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "0abb83084e8c2bbed409",
-      "title": "v3.62.2",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
-      "source": "OpenAI SDK",
-      "source_type": "Release",
-      "published_at": "2026-12-02T02:35:18+00:00",
-      "summary": "3.62.2 (2026-12-02)\nBug Fixes\n\napi: support websockets 17 in the realtime extra (#4359) (358c61e)",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "00b0a3e085df8a1ab37b",
-      "title": "v3.62.1",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.1",
-      "source": "OpenAI SDK",
-      "source_type": "Release",
-      "published_at": "2026-12-02T01:22:18+00:00",
-      "summary": "3.62.1 (2026-12-02)\nChores\n\nupgrade ty to 1.0.0 (#4356) (7e007e7)",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "1e64b36b869d8d72f4a2",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-12-02T01:05:00+00:00",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "02aec8b53abe4b2322f6",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "29451cfad35c65c6713a",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "b0b0d8a03e09294cc39e",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "source_type": "Official",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
     }
   ],
   "sources_checked": 13
