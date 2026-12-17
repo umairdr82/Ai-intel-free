@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-17T18:27:55.565026+00:00",
+  "updated_at": "2026-12-17T22:50:16.344450+00:00",
   "stories": [
+    {
+      "id": "fceabfe70e34b6329aeb",
+      "title": "v0.40.24",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-17T22:05:01+00:00",
+      "summary": "What's Changed\n\nPi: use the Ollama plugin by @hoyyeva in #19798\nopenai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564\nopenai: resolve tool names from preceding calls by @milennalim in #20587\ndiscover: include macOS swap-outs in memory pressure by @Lanqiao-Luca in #19897\nmodel/parsers: return unparsed qwen tool calls as content without tools by @jaingaurav in #20597\nmlxrunner: evaluate persistent cache state during pipelined decoding by @jayd609 in #20606\nllama.cpp: version bump b13396 by @dhiltgen in #20602\nbuild: update Go toolchain and dependencies by @pdevine in #20635\nmlxrunner: leave a qwen4 head that is ",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "26040c66e29ca444920f",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-17T19:24:18+00:00",
+      "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "ee706ac258555a120e84",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -4927,28 +4949,6 @@
       "published_at": "2026-12-02T05:00:00+00:00",
       "summary": "arXiv:2612.00480v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated strong reasoning capabilities through extended chain-of-thought generation, yet they may take suboptimal directions at critical reasoning transitions or continue reasoning after a correct answer has already emerged. We introduce Self-teaching Decision and Exit for Reasoning (SeDER), a lightweight framework that adaptively controls both the direction and length of reasoning while keeping the underlying language model frozen. At its core, a decision-token head selectively intervenes at uncertain reasoning transitions. Using successful rollouts genera",
       "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "e43e0eab4613d174f3c6",
-      "title": "TrimData: Transfer-Aware Multimodal Data Selection",
-      "url": "https://arxiv.org/abs/2612.00496",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00496v1 Announce Type: new \nAbstract: Vision-language models learn from a large pool of image-text pairs drawn from several datasets. By keeping examples that help the model learn, data selection aims for the largest performance gain at a fixed training cost or comparable performance with less computation. The two decisions are how much data to take from each dataset and which examples to keep. The benefit of adding a dataset depends on what the model can already learn from the training data. The challenge is to choose dataset proportions based on how the mixture affects learning, while choosing individual examples based on how muc",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "fd9c2af6e65fe1dca335",
-      "title": "Fact-Checking Evaluation Must be Ambiguity-Aware",
-      "url": "https://arxiv.org/abs/2612.00503",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00503v1 Announce Type: new \nAbstract: Current fact-checking benchmarks evaluate systems as if every claim has a single correct label, even when the claim is vague, underspecified, or supported by conflicting evidence. Our position is that this practice is not merely incomplete but actively misleading. It rewards systems for matching benchmark labels while ignoring whether the verification task was well-posed in the first place. We argue that ambiguity must be evaluated explicitly, not hidden inside accuracy and F1 score. To support this position, we introduce an ambiguity-aware evaluation framework and pilot experiments that first ",
-      "importance": 2,
       "status": "PREPRINT"
     }
   ],
