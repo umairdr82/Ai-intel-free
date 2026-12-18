@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-18T09:41:23.360639+00:00",
+  "updated_at": "2026-12-18T16:16:46.886477+00:00",
   "stories": [
+    {
+      "id": "335585030f1da7f4fa3b",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.\nThe post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "59a3bc9939b05d6be576",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "efb8eae1a318c68d6f5d",
       "title": "v0.40.24",
@@ -329,6 +351,17 @@
       "published_at": "2026-12-18T00:39:27+00:00",
       "summary": "server: abort interrupted cloud responses after gin recovery\n\n\nserver: combine early cloud response failure tests\n\n\n\nCo-authored-by: milennalim 6766266+milennalim@users.noreply.github.com",
       "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "69748ed582278ac19b50",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary": "",
+      "importance": 4,
       "status": "PRIMARY SOURCE"
     },
     {
@@ -4916,39 +4949,6 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "summary": "arXiv:2612.02900v1 Announce Type: new \nAbstract: We study how two weight-free depth edits, repeating a block of layers and removing a block of layers, affect three Polish language models of the Bielik family: Bielik-4.5B, Bielik-Minitron-7B and Bielik-11B. Every block of one to four consecutive layers is duplicated in turn, the best blocks are selected on one sample and measured on a disjoint one, and the angular-distance pruning criterion of Gromov et al. is applied on top. Sensitivity to depth editing falls as the model grows. Repeating layers 52-54 of Bielik-4.5B raises accuracy on nine zero-shot Polish benchmarks by +5.63 (+2.45 without C",
       "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "5e0f5880a638029eadf2",
-      "title": "Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions",
-      "url": "https://arxiv.org/abs/2612.02901",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02901v1 Announce Type: new \nAbstract: Value functions in reinforcement learning are tied to specific rewards and termination rules, yet tasks within the same environment share the underlying transition dynamics. We study how value functions learned separately across tasks can be consolidated after training to support planning for new objectives. Building on Bellman inversion, we treat frozen Q-functions as complementary linear measurements of the unknown transition law and propose Q-Map Fusion to jointly fit a single shared dynamics model. Model recovery relies only on the source Q-functions and known task specifications, requiring",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "56c93557d6e9104050a1",
-      "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
-      "url": "https://arxiv.org/abs/2612.02919",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02919v1 Announce Type: new \nAbstract: Trajectories collected from deployed coding agents record many actions but little of the reasoning behind them. In a dataset of 20,000 sessions and 775K assistant turns, we observe only 17.6 non-empty reasoning blocks per 100 turns, i.e., more than 82% of assistant turns carry no reasoning supervision. In this paper, we study whether the missing reasoning can be synthesized from the recorded actions. Specifically, we propose an action-grounded synthesis method in which a writer model is shown the context and the kind of the next action (e.g., reading a file) but not its arguments, and several c",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "a96ed7457207bf58517f",
-      "title": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
-      "url": "https://arxiv.org/abs/2612.02927",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02927v1 Announce Type: new \nAbstract: Programmatic benchmarks provide executable tasks for agents that use APIs or structured tools. Evaluating screenshot-based agents on these tasks requires graphical interfaces that preserve their original success criteria. We introduce CUAnything, a pipeline that builds reusable graphical workbenches from source state and operation metadata for computer-use evaluation and data collection. A semantic contract specifies which operations, state transitions, and visible evidence each interface must preserve. Agents observe screenshots and act through mouse and keyboard inputs. Source graders score t",
-      "importance": 2,
       "status": "PREPRINT"
     }
   ],
