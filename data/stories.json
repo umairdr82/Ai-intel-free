@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-18T16:16:46.886477+00:00",
+  "updated_at": "2026-12-18T20:37:38.567782+00:00",
   "stories": [
+    {
+      "id": "c42093e44f560e9b4cb9",
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "source": "Google Research",
+      "source_type": "Official",
+      "published_at": "2026-12-18T19:40:00+00:00",
+      "summary": "Algorithms & Theory",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "c7c4f19bdac41e46376e",
+      "title": "v2.23.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+      "source": "Anthropic SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-18T18:43:12+00:00",
+      "summary": "Features\n\n\napi: add Claude Science to the product filter of the usage and cost reports\n\n\napi: add connector file upload and download counts to user analytics\n\n\napi: add each user's tagged request count to the analytics users report\n\n\napi: add images in MCP tool results\nSend mcp-client-2026-11-21 in place of earlier MCP beta headers. In the beta types, the items of mcp_tool_result content are now text or image blocks, so code that assumes text needs to check each item's type.\n\n\napi: add none to Workspace safeguards_storage for zero data retention\n\n\napi: add organization_mcp_servers_disabled and organization_media_urls_disabled error codes\n\n\nap",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "e340fa5e798240b7269e",
+      "title": "v3.74.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-18T17:09:18+00:00",
+      "summary": "3.74.0 (2026-12-18)\nFeatures\n\napi: add Live speech eagerness, audio delegation and WebRTC video (#4469) (e5c61a9)\napi: support Responses tool updates and preserve replayed fields (#4459) (1675455)\nexamples: share embedding billing pauses across local workers (#4467) (a271f60)",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "8581291c60b6bb203221",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "source": "Google Research",
+      "source_type": "Official",
+      "published_at": "2026-12-18T16:53:57+00:00",
+      "summary": "Health & Bioscience",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "335585030f1da7f4fa3b",
       "title": "Adding custom CodeQL queries to Code Scanning",
@@ -13,6 +57,28 @@
       "status": "PRIMARY SOURCE"
     },
     {
+      "id": "5deaeedc4f145dbf66cd",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "88f5bfc0a828ea1a25fb",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
       "id": "59a3bc9939b05d6be576",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -20,6 +86,17 @@
       "source_type": "Official",
       "published_at": "2026-12-18T08:00:00+00:00",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "88243b2551bd3a7bd598",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "importance": 4,
       "status": "PRIMARY SOURCE"
     },
@@ -362,6 +439,17 @@
       "published_at": "2026-12-18T00:00:00+00:00",
       "summary": "",
       "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "d83a856607b58afde171",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "importance": 3,
       "status": "PRIMARY SOURCE"
     },
     {
@@ -3500,6 +3588,17 @@
       "status": "PRIMARY SOURCE"
     },
     {
+      "id": "dc8607cd040230b3eae8",
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "source": "Google DeepMind",
+      "source_type": "Official",
+      "published_at": "2026-12-08T14:20:38+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
       "id": "6e720a665ec56d087e1e",
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
@@ -4849,105 +4948,6 @@
       "source_type": "Preprint",
       "published_at": "2026-12-03T05:00:00+00:00",
       "summary": "arXiv:2612.02758v1 Announce Type: new \nAbstract: Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that logs per-step latency, token growth, VRAM composition, and GPU utilization. Three bottlenecks emerge. Under long-context serving engines, non-weight s",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "d42449c44674523fe31f",
-      "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
-      "url": "https://arxiv.org/abs/2612.02770",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02770v1 Announce Type: new \nAbstract: Agentic discovery systems choose experiments and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced its formulation. While e-processes allow sequential testing, optional stopping, replication, and online claims, their guarantees require each test and error level to be fixed before its outcome is revealed, an order not enforced in agent workflows. We introduce EvidenceTree, an auditable confirmation harness based on e-values that supplies this control through typed Model Context Protocol (MCP) tools: the LLM may explore freely, but credentials a",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "4594e421eeb15d91b15f",
-      "title": "Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization",
-      "url": "https://arxiv.org/abs/2612.02810",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02810v1 Announce Type: new \nAbstract: This work presents Track-It, an open source toolkit for building high-quality multimodal datasets for Human Activity Recognition (HAR). Unlike prior work, which mostly releases only the collected dataset or a lightweight pre-processing script, the proposed toolkit integrates, in a single pipeline, a smartphone-based data acquisition application, a server-side backend for data synchronization, validation and processing, a face-masking anonymization application, a data labeling, and a visualization interface. To synchronize recordings across devices, the server provides a common time reference, a",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "276dc9391324cd434739",
-      "title": "Too Many Digits? A Test of False Precision in Language-Model Calculations",
-      "url": "https://arxiv.org/abs/2612.02818",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02818v1 Announce Type: new \nAbstract: A calculation can be numerically correct and still report more digits than its measured inputs justify. We tested this false precision on 180 calculations from six task families. Three language models answered each task under a neutral prompt, a lab-report prompt, and a prompt asking for the significant-figure rules, yielding 4860 responses. After recovering unambiguous JSON answers from surrounding text, false precision occurred in 32.4% to 43.9% of neutral responses across models, although 1619 of 1620 neutral answers were numerically correct. Both instructions reduced false precision by at l",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "cae00e837e8608929c40",
-      "title": "Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models",
-      "url": "https://arxiv.org/abs/2612.02822",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02822v1 Announce Type: new \nAbstract: Open-weight chat models are increasingly post-trained on prompts collected from real users, with responses regenerated by a public teacher model and the prompt tokens masked out of the training loss. Those who contributed the prompts may want to verify whether a released model was trained on them, a question of accountability that the developer need not answer. This is hard: the prompt was not a training target, and the owner never sees the trained response. The published prompt-only audits we evaluate, which test the likelihood of the prompt or inspect the model's own generations, stay at or n",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "07a782914e1302922214",
-      "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
-      "url": "https://arxiv.org/abs/2612.02844",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02844v1 Announce Type: new \nAbstract: LLMs are regularly evaluated on static benchmarks or within evaluation harnesses that give them agentic capabilities. However, these evaluation methodologies try to be as context agnostic as possible. Due to this, the results of those benchmarks do not necessarily transfer over to production contexts. Nuances, specific failure modes, and multilingual usage are lost in those evaluations. We evaluate prompt-based guardrails in humanitarian, financial, and social engineering contexts, finding that guardrails prompted with bespoke policies outperform those prompted with generic safety policies on e",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "073cb9f5b5a11f2d8aa1",
-      "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
-      "url": "https://arxiv.org/abs/2612.02850",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02850v1 Announce Type: new \nAbstract: We present Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of open-weight retrieval models spanning multilingual text retrieval, visual document retrieval, and reranking. The family provides embedding and reranking models at 8B and 1B scales. Nemotron 3 Embed establishes multilingual text representations through backbone adaptation and retrieval training. Nemotron 3.5 Embed extends these models to document images while preserving their text embeddings, allowing existing text indexes to be reused. Retrieval-aware pruning and knowledge distillation produce compact models that retain ",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "a24128e1226a9dd78756",
-      "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
-      "url": "https://arxiv.org/abs/2612.02851",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02851v1 Announce Type: new \nAbstract: LLMs are increasingly deployed as course-specific tutors, but their usefulness depends on grounding in vetted course materials that change during the semester. Our prior work built a multimodal retrieval-augmented generation, or RAG, system for a machine learning course, DS3001 Foundations of Machine Learning, and found that retrieval improved grounding but that fixed retrieval strategies were suboptimal, since performance depended on question specificity and context composition. That result motivates a different question: whether how a corpus is structured at ingest time matters more than how ",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "7fba38dbd9924a14735b",
-      "title": "Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier",
-      "url": "https://arxiv.org/abs/2612.02860",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02860v1 Announce Type: new \nAbstract: As scientific knowledge accumulates, each new generation may face more to learn before it can contribute. AI offers a form of external cognitive support that could change how learners acquire and use that knowledge. We propose that structured AI tutoring could shorten the time to a durable competency standard and advance research entry where access permits. We tested observable implications using two U.S. doctorate data releases, public records from two educational experiments, and a deterministic model of research entry and exit. The U.S. median time from bachelor's degree to doctorate rose fr",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "39bdbe3065b8da357235",
-      "title": "Layer duplication and redundancy in Bielik models on Polish benchmarks: 4.5B, 7B and 11B",
-      "url": "https://arxiv.org/abs/2612.02900",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02900v1 Announce Type: new \nAbstract: We study how two weight-free depth edits, repeating a block of layers and removing a block of layers, affect three Polish language models of the Bielik family: Bielik-4.5B, Bielik-Minitron-7B and Bielik-11B. Every block of one to four consecutive layers is duplicated in turn, the best blocks are selected on one sample and measured on a disjoint one, and the angular-distance pruning criterion of Gromov et al. is applied on top. Sensitivity to depth editing falls as the model grows. Repeating layers 52-54 of Bielik-4.5B raises accuracy on nine zero-shot Polish benchmarks by +5.63 (+2.45 without C",
       "importance": 3,
       "status": "PREPRINT"
     }
