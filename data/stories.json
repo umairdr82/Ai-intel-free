@@ -1,15 +1,59 @@
 {
-  "updated_at": "2026-12-17T22:50:16.344450+00:00",
+  "updated_at": "2026-12-18T02:23:18.407152+00:00",
   "stories": [
     {
-      "id": "fceabfe70e34b6329aeb",
+      "id": "4603ecd0bfff99931944",
       "title": "v0.40.24",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-18T02:19:08+00:00",
+      "summary": "MolmoWeb2\nAi2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.\nollama pull molmoweb2:9b\n\nNote: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page.\nWhat's Changed\n\nClef 2 now runs on Windows and Linux by @dhiltgen in #20602\nollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798\nMore reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587\nQwen models no longer return an error when a reply contains ",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "069dde50819744c0a6f0",
+      "title": "v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-18T00:39:27+00:00",
+      "summary": "server: abort interrupted cloud responses after gin recovery\n\n\nserver: combine early cloud response failure tests\n\n\n\nCo-authored-by: milennalim 6766266+milennalim@users.noreply.github.com",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "ef9e4bc38abeaba4ed67",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-17T23:34:10+00:00",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "2a314de7e8671607f3d5",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-17T22:51:03+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "fceabfe70e34b6329aeb",
+      "title": "v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
       "source": "Ollama",
       "source_type": "Release",
-      "published_at": "2026-12-17T22:05:01+00:00",
-      "summary": "What's Changed\n\nPi: use the Ollama plugin by @hoyyeva in #19798\nopenai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564\nopenai: resolve tool names from preceding calls by @milennalim in #20587\ndiscover: include macOS swap-outs in memory pressure by @Lanqiao-Luca in #19897\nmodel/parsers: return unparsed qwen tool calls as content without tools by @jaingaurav in #20597\nmlxrunner: evaluate persistent cache state during pipelined decoding by @jayd609 in #20606\nllama.cpp: version bump b13396 by @dhiltgen in #20602\nbuild: update Go toolchain and dependencies by @pdevine in #20635\nmlxrunner: leave a qwen4 head that is ",
-      "importance": 3,
+      "published_at": "2026-12-17T20:00:19+00:00",
+      "summary": "Render MolmoWeb2 prompts with thinking disabled and preserve browser\nactions as assistant text so the agent can replay them verbatim.\nKeep literal markup in typed text and avoid advertising generic tools\nor thinking inherited from Qwen3.5.",
+      "importance": 4,
       "status": "PRIMARY SOURCE"
     },
     {
@@ -4905,50 +4949,6 @@
       "published_at": "2026-12-02T05:00:00+00:00",
       "summary": "arXiv:2612.00438v1 Announce Type: new \nAbstract: Unlearnable examples (UEs) aim to prevent machine learning models from extracting useful information in protected training data. Extending UEs to segmentation is practically important but challenging, because pixel-level annotations are expensive to obtain and therefore cannot be assumed available when generating protective perturbations. This motivates us to study unsupervised unlearnable segmentation, where UE perturbations must be generated without segmentation annotations. Since dense prediction fundamentally relies on region-level affinity and cross-layer feature correspondence, effective ",
       "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "9776bbb58d1603941118",
-      "title": "One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form",
-      "url": "https://arxiv.org/abs/2612.00445",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00445v1 Announce Type: new \nAbstract: On-device virtual assistants run dozens of lightweight text classifiers--spanning intent detection, topic routing, sentiment analysis, and spam filtering---and the standard engineering solution is to train, store, and maintain one separate neural model per task. In this paper, we show that a single vocabulary-free encoder of 1.1,MB can serve all of them simultaneously and extend to brand-new tasks without a single gradient step. Each task owns a 1,KB low-rank similarity lens; when a new task arrives, its lens is solved in closed form from just 20 labelled examples per class. The central technic",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "ea0a9c7c850954b572bd",
-      "title": "LGSA: Cross-Scale Graph Domain Adaptation via Local-Global Structural Alignment",
-      "url": "https://arxiv.org/abs/2612.00457",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00457v1 Announce Type: new \nAbstract: Graph domain adaptation (GDA) aims to transfer knowledge from a labeled source graph to an unlabeled target graph. Existing GDA methods typically assume that the source graph provides sufficiently complete information for reliable cross-domain alignment. However, this assumption is often unrealistic in practice, where only a small sampled source graph may be available due to privacy, annotation, storage, or data-collection constraints. In this paper, we study Cross-Scale Graph Domain Adaptation (CSGDA), where adaptation is performed from a limited-scale source graph to a larger target graph. Ou",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "9759b3fdc64878ec6d76",
-      "title": "Measuring Session State Recovery for Crashed LLM Agents",
-      "url": "https://arxiv.org/abs/2612.00477",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00477v1 Announce Type: new \nAbstract: When an LLM agent's session crashes, resuming it requires restoring part of its state, but which state, and how completely it must be preserved, has not been systematically measured. We inject crashes into agents on two tool-calling benchmarks, TauBench and AppWorld, under a self-hosted inference configuration verified to be deterministic, and resume each crashed agent with and without a conversation snapshot. Crashes occur at LLM call boundaries, and tool results that reach the platform are persisted and delivered on resume. Under these conditions, restoring a conversation snapshot that includ",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "419406afceec7da65811",
-      "title": "Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models",
-      "url": "https://arxiv.org/abs/2612.00480",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00480v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated strong reasoning capabilities through extended chain-of-thought generation, yet they may take suboptimal directions at critical reasoning transitions or continue reasoning after a correct answer has already emerged. We introduce Self-teaching Decision and Exit for Reasoning (SeDER), a lightweight framework that adaptively controls both the direction and length of reasoning while keeping the underlying language model frozen. At its core, a decision-token head selectively intervenes at uncertain reasoning transitions. Using successful rollouts genera",
-      "importance": 3,
       "status": "PREPRINT"
     }
   ],
