@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-18T20:37:38.567782+00:00",
+  "updated_at": "2026-12-19T00:32:56.866131+00:00",
   "stories": [
+    {
+      "id": "64e711f047d971ae997d",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "source": "Google Research",
+      "source_type": "Official",
+      "published_at": "2026-12-18T22:05:00+00:00",
+      "summary": "Machine Intelligence",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "a3d54e47b8887b2eff4e",
+      "title": "v3.74.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-18T21:48:54+00:00",
+      "summary": "3.74.1 (2026-12-18)\nPerformance Improvements\n\navoid copying growing text while draining Responses streams (#4495) (0512170)\navoid copying unused initial WebSocket metadata (#4501) (a142b53)\navoid importing NumPy for the first embedding (#4484) (6928eb8)\nconsider the combined size of inline images (#4498) (644a9c1)\nconstruct concrete response models directly (#4499) (7c8ce01)\ndefer loading aiohttp until client construction (#4485) (0c8a01d)\ndefer schemas for untyped response fields (#4475) (cf1aa79)\nencode large inline media directly to bytes (#4503) (367812b)\nencode large inline media separately from Unicode text (#4482) (d6da9b9)\nfree raw st",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "c42093e44f560e9b4cb9",
       "title": "Mathematical proof discovery with Gemini",
@@ -450,6 +472,39 @@
       "published_at": "2026-12-18T00:00:00+00:00",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "5bd559d3620895a8d14f",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "cafa28babd98a68fd2cb",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "30bc467cf00aa22895aa",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "importance": 4,
       "status": "PRIMARY SOURCE"
     },
     {
@@ -4894,61 +4949,6 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "summary": "arXiv:2612.02704v1 Announce Type: new \nAbstract: Abliteration is a cheap and common way to remove refusal behavior from open-weight language models. Since it removes parts of the weight matrix by projection, the difference in base and abliterated weights is a projection of the base weights. Thus, we propose a statistic that detects abliteration by measuring how far this difference is from a projection of the base weights. Evaluated on 72 labeled public derivatives of five base models, it separates all 14 abliterations from all 58 other models, given the base model's weights. The statistic is computed per matrix, so it applies to edits that us",
       "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "1b7b17ee6bceae4689ba",
-      "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
-      "url": "https://arxiv.org/abs/2612.02712",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02712v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) have become the default framework for connecting perception to language, yet perception remains tied to the language model it was trained with. Most systems, from adapter-based models to natively multimodal ones, still train their encoders jointly with one specific LLM, forcing retraining whenever a new language backbone arrives and breaking down for data-scarce modalities. Projecting frozen off-the-shelf encoders into unseen LLMs also falls short, because semantic and modality-specific information remain entangled. We study how to train perceptual encod",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "f9342788291e72fe9f58",
-      "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2612.02720",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02720v1 Announce Type: new \nAbstract: Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available at training time into improvements in a deployment-time policy. We introduce CritiqueWheel, a critique-privileged self-distillation framework that uses critiques of a model's failures as privileged supervision for trajectory-producing VLAs. After pretraining a driving VLA, we mine poor trajectory predictions and generate textual critiques",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "cce751d54fea426686a1",
-      "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
-      "url": "https://arxiv.org/abs/2612.02741",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02741v1 Announce Type: new \nAbstract: Language models, when repeatedly fine-tuned on their correct answers, can become more accurate on some problems while losing the ability to solve others. We build CogArch (Cognitive Architecture), a team made up of one small language model whose design draws on how people solve problems. People often look at a problem in several ways (logically, creatively, or emotionally) and draw on memories of similar problems. CogArch therefore runs one model (Qwen2.5-1.5B-Instruct) as four persona-prompted specialists and a coordinator that learns which of their answers to submit, with an episodic memory o",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "496594eab05e582d7871",
-      "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
-      "url": "https://arxiv.org/abs/2612.02743",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02743v1 Announce Type: new \nAbstract: Future fusion systems depend on complementary diagnostics, yet missing measurements can disrupt plasma-state inference. Reconstructing absent waveforms does not establish whether the physical information needed to interpret plasma dynamics is preserved. Here we introduce HELIOS, a self-supervised flow-matching generative model that learns a joint representation of multi-modal DIII-D measurements. Instead of learning fixed diagnostic-to-diagnostic mappings, one model conditionally reconstructs any-to-any diagnostic families from the measurements that remain available. Comparisons with a masked a",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "5902bf3dffcf436acbc9",
-      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
-      "url": "https://arxiv.org/abs/2612.02758",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02758v1 Announce Type: new \nAbstract: Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that logs per-step latency, token growth, VRAM composition, and GPU utilization. Three bottlenecks emerge. Under long-context serving engines, non-weight s",
-      "importance": 3,
       "status": "PREPRINT"
     }
   ],
