@@ -1,14 +1,25 @@
 {
-  "updated_at": "2026-12-19T17:39:49.428817+00:00",
+  "updated_at": "2026-12-19T21:23:21.007734+00:00",
   "stories": [
     {
-      "id": "3db5a452fa2a1039bf98",
+      "id": "bbb8c416511fd2aa7a01",
       "title": "v0.40.25",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-19T21:04:12+00:00",
+      "summary": "What's Changed\n\nmlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590\nmlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649\ncmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662\nmlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661\nllama.cpp: version bump b13494 by @pdevine in #20676\nAdd muse-glimmer-1.5 by @pdevine in #20680\n\nFull Changelog: v0.40.24...v0.40.25-rc0",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "3db5a452fa2a1039bf98",
+      "title": "v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
       "source": "Ollama",
       "source_type": "Release",
-      "published_at": "2026-12-19T09:09:59+00:00",
-      "summary": "What's Changed\n\nmlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590\nmlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649\ncmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662\nmlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661\nllama.cpp: version bump b13494 by @pdevine in #20676\nAdd muse-glimmer-1.5 by @pdevine in #20680\n\nFull Changelog: v0.40.24...v0.40.25-rc0",
+      "published_at": "2026-12-19T07:55:59+00:00",
+      "summary": "mlxrunner: support Muse Glimmer 1.5\n\nNormalize Hugging Face embeddings after lookup and use split-half RoPE for text and vision. Respect the vision position indexing flag while retaining the original flat checkpoint layout.\nSelect the Glimmer 1.5 renderer for numeric reasoning budgets and tool history. Cover both layouts and compare rendered prompts with the publisher template.",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -4937,17 +4948,6 @@
       "source_type": "Preprint",
       "published_at": "2026-12-03T05:00:00+00:00",
       "summary": "arXiv:2612.02543v1 Announce Type: new \nAbstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering pipeline that, applied to any candidate pool of olympiad-style problems, removes problems susceptible to answer-only guessing and retains only those f",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "f2bd9a461633128b9879",
-      "title": "Multimodal AI Detection In Two Words",
-      "url": "https://arxiv.org/abs/2612.02621",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02621v1 Announce Type: new \nAbstract: AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, making automated detection a practical necessity. Existing detectors are, however, largely unimodal and their predictions are not faithfully explainable. We propose a unified method that addresses both of these issues by extending neologism learning from steering of text generation to multimodal classification. We add two tokens $\\lt\\mathtt{REAL}\\gt$ and $\\lt\\mathtt{AIGEN}\\gt$, to the vocabulary of an otherwise-frozen multimodal LLM (MLLM) and train only their embedding rows (less than ",
       "importance": 2,
       "status": "PREPRINT"
     }
