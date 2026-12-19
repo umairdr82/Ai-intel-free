@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-19T06:17:01.504410+00:00",
+  "updated_at": "2026-12-19T12:32:13.405245+00:00",
   "stories": [
+    {
+      "id": "3db5a452fa2a1039bf98",
+      "title": "v0.40.25",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-19T09:09:59+00:00",
+      "summary": "What's Changed\n\nmlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590\nmlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649\ncmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662\nmlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661\nllama.cpp: version bump b13494 by @pdevine in #20676\nAdd muse-glimmer-1.5 by @pdevine in #20680\n\nFull Changelog: v0.40.24...v0.40.25-rc0",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "64e711f047d971ae997d",
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
@@ -4937,17 +4948,6 @@
       "source_type": "Preprint",
       "published_at": "2026-12-03T05:00:00+00:00",
       "summary": "arXiv:2612.02621v1 Announce Type: new \nAbstract: AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, making automated detection a practical necessity. Existing detectors are, however, largely unimodal and their predictions are not faithfully explainable. We propose a unified method that addresses both of these issues by extending neologism learning from steering of text generation to multimodal classification. We add two tokens $\\lt\\mathtt{REAL}\\gt$ and $\\lt\\mathtt{AIGEN}\\gt$, to the vocabulary of an otherwise-frozen multimodal LLM (MLLM) and train only their embedding rows (less than ",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "f45dbace57f81ae99a04",
-      "title": "Detecting Abliteration as a Projection of the Base Weights",
-      "url": "https://arxiv.org/abs/2612.02704",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "summary": "arXiv:2612.02704v1 Announce Type: new \nAbstract: Abliteration is a cheap and common way to remove refusal behavior from open-weight language models. Since it removes parts of the weight matrix by projection, the difference in base and abliterated weights is a projection of the base weights. Thus, we propose a statistic that detects abliteration by measuring how far this difference is from a projection of the base weights. Evaluated on 72 labeled public derivatives of five base models, it separates all 14 abliterations from all 58 other models, given the base model's weights. The statistic is computed per matrix, so it applies to edits that us",
       "importance": 2,
       "status": "PREPRINT"
     }
