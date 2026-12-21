@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-21T08:59:22.672928+00:00",
+  "updated_at": "2026-12-21T19:02:25.211769+00:00",
   "stories": [
+    {
+      "id": "67626c11204e8ab4f9de",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "summary": "",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "48857fa8de9b8c021da7",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-21T17:30:16+00:00",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\nThe post Highlights from Git 2.98 appeared first on The GitHub Blog.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "52890464b930b8e67fe1",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "source_type": "Official",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "7b4968b29b556a7ce107",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nThe post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "9935b53850acd7226995",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "446ffdd3202a17c57ae8",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "7686e777aa8296aa1571",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "4db12deb192df48ff583",
       "title": "Consilient persona induction from observed behaviour for user simulation by language models",
@@ -4871,83 +4948,6 @@
       "source_type": "Preprint",
       "published_at": "2026-12-04T05:00:00+00:00",
       "summary": "arXiv:2612.04688v1 Announce Type: new \nAbstract: LLM agents can turn the algorithm from a research paper into working code. Existing paper-to-code systems generate a separate standalone repository for each algorithm, while researchers collect and run algorithms inside a shared framework for consistent evaluation and maintenance. Implementing a paper inside such a framework requires reusing the base components that the framework shares across algorithms and placing each algorithm-specific behavior at the extension point where it belongs, without changing the core code of the framework. We propose Paper2Frame, which implements an algorithm on t",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "e14f72dd0200d5249084",
-      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
-      "url": "https://arxiv.org/abs/2612.04775",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04775v1 Announce Type: new \nAbstract: Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate matched transcripts with and without the cognitive-model (CM) conditioning from identical patient profiles and evaluate them across 11 ordinal dimens",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "d4813a5e8fc345dfd51f",
-      "title": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
-      "url": "https://arxiv.org/abs/2612.04779",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04779v1 Announce Type: new \nAbstract: A central challenge in learning the dynamics of turbulence is its multiscale nature: accurate prediction requires accounting for interactions across features of vastly different scales. Hierarchical multiresolution encoder-decoder architectures, such as convolutional U-Nets or Swin U-Nets, efficiently learn multiscale interactions by processing features at corresponding scale levels while maintaining a computational cost that scales linearly with system size. Skip connections transfer same-scale information from the encoder to the decoder. However, in time-dependent flows, advection transports ",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "a017fa2249e75d999c82",
-      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
-      "url": "https://arxiv.org/abs/2612.04820",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04820v1 Announce Type: new \nAbstract: Wearable devices provide rich temporal data on Physical Activity (PA), yet translating this into actionable recommendations of healthier behaviours remains a challenging problem. Most existing approaches rely on aggregated metrics (e.g. daily step counts) that fail to identify opportunity windows within a user's daily routine. Furthermore, current approaches rarely integrate dietary intake, user context and practical constraints into the analysis. We present MARPA, a multi-agent Large Language Model (LLM) framework that combines temporal PA analysis, dietary intake and user context to generate ",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "777fad05fda821a90371",
-      "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
-      "url": "https://arxiv.org/abs/2612.04824",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04824v1 Announce Type: new \nAbstract: Long-running LLM agent systems reuse the same specialized subagents again and again, so a supervisor's trust in each of them is state that carries forward. Yet when a recommendation is rejected, the supervisor usually learns only that the agent was wrong. The same wrong answer can come from missing context, a failed tool, a task routed to the wrong specialist, or a genuine reasoning weakness, and each cause implies a different future. We propose a Causal Claim-to-Trust Graph that extends claim-level provenance with failure cause, persistence, scope and resolution state, and we build CausalTrust",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "26d6e7901d7dac3a2853",
-      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-      "url": "https://arxiv.org/abs/2612.04831",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04831v1 Announce Type: new \nAbstract: Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss.\n  We present LongMemOS, a single-executable Rust deterministic memory operating system with a zero-LLM, zero-learned-embedding write path. Incoming turns are persisted offline in an encrypted, append-only local store split at 32 KiB UTF-8 boundaries, with ",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "ec728a7741cd744dbe40",
-      "title": "Beyond Artifact Fidelity: Measuring Epistemic Drift in LLM-Assisted Digital Forensics",
-      "url": "https://arxiv.org/abs/2612.04853",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04853v1 Announce Type: new \nAbstract: Large language models (LLMs) can reproduce digital-forensic artifacts while generating conclusions that exceed their evidentiary support. We characterize such changes in evidentiary status as \\emph{epistemic drift}, including turning a planned action into a completed action, an unresolved question into an observed fact, or temporal proximity into causality. We propose a three-level evaluation framework separating artifact fidelity, relationship grounding, and epistemic fidelity. We assess forensic claims as Supported, Reasonable Inference, Unsupported, or Contradicted, with a separate epistemic",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "10b5ed7a528e9a488f6d",
-      "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
-      "url": "https://arxiv.org/abs/2612.04866",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04866v1 Announce Type: new \nAbstract: Small ($\\leq$8B) language-model agents are cheap enough to run as the execution layer of data pipelines, calling SQL engines, table readers, and calculators. What happens when a tool lies to them? We study one specific failure: the agent \\emph{says} the result is corrupted, then uses it anyway. A corrupted-tool-result harness injects three corruption types (\\textsc{fabricated\\_success}, \\textsc{wrong\\_cell}, \\textsc{plausible\\_stale}) into otherwise faithful tool outputs; a paired design elicits, on the same item, a verbalized trust judgment and a task continuation, and measures the conditioned",
       "importance": 3,
       "status": "PREPRINT"
     }
