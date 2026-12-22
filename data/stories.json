@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-22T16:50:50.564334+00:00",
+  "updated_at": "2026-12-22T22:01:10.272916+00:00",
   "stories": [
+    {
+      "id": "67fe3dcec7d1c71eb771",
+      "title": "v3.75.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-22T19:29:29+00:00",
+      "summary": "3.75.0 (2026-12-22)\nFeatures\n\napi: add model family and API source cost filters (#4434) (0f1856b)\napi: support image edits by saved request ID or image reference (#4543) (309c255)\nembeddings: share verified billing pauses across async workers (#4528) (16c8f48)\nexamples: pace Responses workers sharing rate limits (#4512) (f1bed0b)\nexamples: share verified billing pauses across embedding workers (#4511) (d698833)\nexamples: share verified billing pauses across Responses workers (#4524) (de8493f)\nset a deadline for server-directed 429 retries (#4544) (e492c71)\n\nBug Fixes\n\nembeddings: preserve a second billing denial from a recovery probe (#4532) ",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "485b3725f878d0a2ea3e",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "97907c0bf6815f280491",
+      "title": "v2.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "source": "Anthropic SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-22T18:33:11+00:00",
+      "summary": "Features\n\n\napi: add schema_enforcement_failed to the beta stop_details types\n\n\napi: add support for Claude Tag Bundle credentials and domains\n\n\napi: add support for creating and renaming Claude Tag Bundles\n\n\napi: add support for resumption and server timeouts\nSend the resumption-2026-10-08 beta and enable resumption to continue a response that stopped at a limit. server_timeout_minutes sets how long the server works on a request. In the beta types, stop_details is now a union, so check its type before reading a refusal's fields.\n\n\nmiddleware: add BetaAutoResumeMiddleware\n\n\nstreaming: handle incomplete blocks and replayed output\nThe content_bl",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "c0c57f6011b7b19bfe73",
       "title": "What if your data analytics agent can learn in between requests?",
@@ -32,6 +65,17 @@
       "published_at": "2026-12-22T14:02:46+00:00",
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "bcb138e2775990be6991",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "importance": 3,
       "status": "PRIMARY SOURCE"
     },
     {
@@ -4905,50 +4949,6 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "summary": "arXiv:2612.06477v1 Announce Type: new \nAbstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube. For a given scramble, Kybos predicts a solution path and assigns a time to each turn from predicted phase durations. The results show that Kybos solved 98.13% of the random-state scrambles. The solution paths provided by Kybos were closer to recorded human solves in length and consecutive-face patterns than those produced by an exact shortest-path algorithm. ",
       "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "5d34b4681a5831896088",
-      "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
-      "url": "https://arxiv.org/abs/2612.06494",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06494v1 Announce Type: new \nAbstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We developed and evaluated a language-model-assisted process for acquiring declarative Temporal Abstraction Knowledge (TAK) and, in an exploratory extension, procedural knowledge represented as Asbru plans. Language models author structured intermediate descriptions, which deterministic software converts into linked XML definitions and validates. We compared three organizations of TAK extraction requests (direct, independent ontological-type and se",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "28cb7c7d959513e2be0e",
-      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
-      "url": "https://arxiv.org/abs/2612.06496",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06496v1 Announce Type: new \nAbstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations. That evidence is only useful if a reviewer can tell what a reported number measures. We examine this in one fully documented setting: the 59-item Afinidad Pol\\'itica voting-advice questionnaire, given to seven API deployments one item at a time, all at once, in shuffled order, and in Spanish, Catalan, Basque and Galician (808 complete questionnaires from 843 attempts; logs released). Four findings show how a single score can mislead. Fi",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "27435c1723d03802f42b",
-      "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
-      "url": "https://arxiv.org/abs/2612.06546",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06546v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards (RLVR) can improve downstream performance, yet prior work has reported inconsistencies between models' reasoning and their final answers. Such inconsistencies can mislead humans or weaker models that rely on explanations to learn from or verify a model's conclusions. We investigate whether post-training can improve reasoning reliability in chess while preserving task accuracy. We extend standard RLVR with tandem training, a recent post-training method in which the model co-generates rollouts with a weaker partner: a frozen copy of its checkpoint be",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "1099f92d233c5fe1635c",
-      "title": "Foundation Modeling for Payment Intelligence",
-      "url": "https://arxiv.org/abs/2612.06555",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06555v1 Announce Type: new \nAbstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, and forecast within transaction-centric environments has become a central challenge in payment AI. Recently, Payment Transaction Foundation Models (PTFMs), driven by large-scale pretraining and diverse model architectures, have shown strong potential across payment and banking tasks such as fraud detection, user modeling, and transaction representation learning. Their emergence marks a shift from ",
-      "importance": 3,
       "status": "PREPRINT"
     }
   ],
