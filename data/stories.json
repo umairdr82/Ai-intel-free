@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-21T19:02:25.211769+00:00",
+  "updated_at": "2026-12-22T01:29:10.010100+00:00",
   "stories": [
+    {
+      "id": "bfaecbca47a232d9a888",
+      "title": "v2.24.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+      "source": "Anthropic SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-21T19:31:37+00:00",
+      "summary": "Features\n\napi: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta)\napi: add resource-named ID fields to more delete responses and deprecate id\napi: add support for Academy enrollments\napi: add the cmek_not_approved error code to message creation\napi: remove the endpoint that deletes Admin API keys\nclient: accept webhook_key on the Google Cloud client\n\nChores\n\ninternal: check every resource that the Vertex and Bedrock Mantle clients lack\n\nDocumentation\n\napi: note that adjacent AI research can trigger frontier_llm refusals\napi: say which credentials can read a compliance review item\napi:",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "67626c11204e8ab4f9de",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -42,6 +53,17 @@
       "source_type": "Official",
       "published_at": "2026-12-21T16:00:00+00:00",
       "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nThe post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "71e961dcc15b7cd5546b",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -352,6 +374,28 @@
       "summary": "arXiv:2612.29940v1 Announce Type: new \nAbstract: In multimodal fusion, a modality's marginal contribution can depend on the combination of modalities already present, which defines its context. Viewing fusion as a vector-valued set function over modality subsets shows that this context dependence is equivalent to interactions of order two or higher. We therefore develop a formulation of multimodal fusion on the Boolean lattice of modality subsets, capturing global higher-order interactions by structuring local context dependence. Building on this formulation, we introduce LatFuse, which constructs fused representations for each subset of moda",
       "importance": 2,
       "status": "PREPRINT"
+    },
+    {
+      "id": "7bcfd617ed679f324479",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "8d12fe1fc95325c9ac77",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
     },
     {
       "id": "bbb8c416511fd2aa7a01",
@@ -4904,50 +4948,6 @@
       "source_type": "Preprint",
       "published_at": "2026-12-04T05:00:00+00:00",
       "summary": "arXiv:2612.04593v1 Announce Type: new \nAbstract: This position paper argues that: \"scholarly communication should transition from static PDFs to Scientific World Models (SWMs).\" Recent advances in foundation models have significantly improved the ability of machine learning (ML) systems to process and generate scientific text, enabling new paradigms in artificial intelligence (AI) for science, literature understanding, and retrieval-augmented reasoning. In parallel, knowledge graphs (KGs) and ontologies reflect a growing demand for structured and machine-interpretable representations of scientific knowledge. However, current approaches still ",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "ff45f87e18cc3e5a0496",
-      "title": "A Game-Integrated On-Device Gaming Assistant",
-      "url": "https://arxiv.org/abs/2612.04595",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04595v1 Announce Type: new \nAbstract: Strategy games layer many complex, interconnected mechanics, resulting in steep learning curves for new players. Traditional onboarding approaches can alleviate some of these learning barriers, but they are often static and expensive to maintain as the game evolves. Recent third-party game assistants aim to provide more dynamic assistance. However, they often rely on expensive vision models and tend to depend on community sources of unverified accuracy. To address these limitations, we propose an on-device game assistant that reads game state directly from the engine, draws on developer-authore",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "d95533a14f08b912803b",
-      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
-      "url": "https://arxiv.org/abs/2612.04598",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04598v1 Announce Type: new \nAbstract: Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge base access, and recovery from user corrections. Existing benchmarks often score final database state or per-call tool accuracy, obscuring cascading errors. We introduce AudioAgentBench, a fixed-trace benchmark with six multi-turn tasks, 221 turns of prerecorded audio, golden tool calls, tool schemas, knowledge bases, and matched TTS and human-recorded variants. Fixed audio traces enable reproducible ",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "dcee7976175fea00132d",
-      "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
-      "url": "https://arxiv.org/abs/2612.04639",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04639v1 Announce Type: new \nAbstract: Large language model (LLM) agents that revise engineering designs are evaluated against simulators, yet scores rarely state the task demand measured or the budget spent. This paper presents the GenAI Workbench (GAIW), in which planner, generator, critic, and runner roles carry out three separately scored tasks on rocket designs, namely unaided apogee prediction, design generation, and repair of a seeded stability failure, with all simulation delegated to the RocketPy flight simulator. Six open-weight model configurations were evaluated on 66 tasks under independently varied LLM-token and simula",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "a0579cdf781faee4af71",
-      "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
-      "url": "https://arxiv.org/abs/2612.04688",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "summary": "arXiv:2612.04688v1 Announce Type: new \nAbstract: LLM agents can turn the algorithm from a research paper into working code. Existing paper-to-code systems generate a separate standalone repository for each algorithm, while researchers collect and run algorithms inside a shared framework for consistent evaluation and maintenance. Implementing a paper inside such a framework requires reusing the base components that the framework shares across algorithms and placing each algorithm-specific behavior at the extension point where it belongs, without changing the core code of the framework. We propose Paper2Frame, which implements an algorithm on t",
       "importance": 3,
       "status": "PREPRINT"
     }
