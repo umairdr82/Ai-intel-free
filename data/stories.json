@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-23T10:11:16.579741+00:00",
+  "updated_at": "2026-12-23T17:22:33.497983+00:00",
   "stories": [
+    {
+      "id": "7d56e53af66c6f03faf0",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "source": "Google Research",
+      "source_type": "Official",
+      "published_at": "2026-12-23T15:21:10+00:00",
+      "summary": "General Science",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "079ee172850b40b9decd",
       "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
@@ -295,6 +306,17 @@
       "source_type": "Release",
       "published_at": "2026-12-23T00:37:11+00:00",
       "summary": "3.76.0 (2026-12-23)\nFeatures\n\napi: show which project rate limits inherit organization defaults (#4547) (11629a3)",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "7c825765ca7384c2b9af",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "source_type": "Official",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     },
@@ -4927,28 +4949,6 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "summary": "arXiv:2612.08350v1 Announce Type: new \nAbstract: Checking whether an autoformalization preserves the meaning of its source usually requires a human, a language-model judge, or a reference formalization plus proof search. We describe an experimental methodology that avoids this for a controlled class of statements. Deterministic renderers turn a formal statement into several matched natural-language versions. Models are asked to recover the formal statement from one of these versions, and their answers are graded against the original. This allows faithfulness to be measured exactly on text that describes everyday objects and actions, which is ",
       "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "0c921b4091074ded699e",
-      "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
-      "url": "https://arxiv.org/abs/2612.08353",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08353v1 Announce Type: new \nAbstract: Deploying large language models (LLMs) for reasoning-intensive tasks presents a fundamental cost-accuracy trade-off: frontier models achieve strong performance but incur substantial inference costs, whereas small local models are inexpensive but less reliable. We introduce SRLA, a refinement framework in which a small language model (SLM) performs the primary reasoning and selectively seeks feedback from an LLM when its reasoning is likely to contain an error. SRLA determines when and where external guidance is needed using Chunk-level Guided Scoring (CGS), a lightweight adapter trained with di",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "879d4a2c414018b2bf30",
-      "title": "Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security",
-      "url": "https://arxiv.org/abs/2612.08363",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08363v1 Announce Type: new \nAbstract: Agentic memory has become a useful tool in many agentic applications. We argue for the particular importance of agentic memory where not recalling a memory if there is no relevant memory available, especially in the cyber security setting. We propose such a system designed with defensive cyber applications in mind, that explicitly allows a combination of structured and unstructured data. In particular, we propose a notion of similarity that causes items that share rare structured data and those that share similar text to be more similar. These similarities can be compared against a chosen thres",
-      "importance": 3,
       "status": "PREPRINT"
     }
   ],
