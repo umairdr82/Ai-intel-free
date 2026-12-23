@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-22T22:01:10.272916+00:00",
+  "updated_at": "2026-12-23T02:26:34.092564+00:00",
   "stories": [
+    {
+      "id": "bdfdd89e7a336e4dda03",
+      "title": "v3.76.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-23T00:37:11+00:00",
+      "summary": "3.76.0 (2026-12-23)\nFeatures\n\napi: show which project rate limits inherit organization defaults (#4547) (11629a3)",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "67fe3dcec7d1c71eb771",
       "title": "v3.75.0",
@@ -4937,17 +4948,6 @@
       "source_type": "Preprint",
       "published_at": "2026-12-07T05:00:00+00:00",
       "summary": "arXiv:2612.06435v1 Announce Type: new \nAbstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. Under expert parallelism, GPUs that host popular experts become stragglers, and tokens routed to remote experts must cross the interconnect. Replicating hot experts addresses both problems at the cost of memory, yet when replication pays off is not well understood. We present ExpertScaler, a simple runtime policy that tracks per-layer expert load with an exponentially weighted moving average, replicates persistently hot experts within a memory bud",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "048148e135ef28fe2075",
-      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
-      "url": "https://arxiv.org/abs/2612.06477",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06477v1 Announce Type: new \nAbstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube. For a given scramble, Kybos predicts a solution path and assigns a time to each turn from predicted phase durations. The results show that Kybos solved 98.13% of the random-state scrambles. The solution paths provided by Kybos were closer to recorded human solves in length and consecutive-face patterns than those produced by an exact shortest-path algorithm. ",
       "importance": 2,
       "status": "PREPRINT"
     }
