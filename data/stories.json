@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T18:48:01.569094+00:00",
+  "updated_at": "2026-12-24T23:29:21.669187+00:00",
   "stories": [
     {
-      "id": "f4aa21de27acdcec41ef",
+      "id": "ef6d24433fd1899acf56",
       "title": "v0.40.26",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
       "source": "Ollama",
       "source_type": "Release",
-      "published_at": "2026-12-24T05:32:16+00:00",
+      "published_at": "2026-12-24T22:08:46+00:00",
       "summary": "What's Changed\n\nmlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734\nopenai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733\nparsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728\nopenai: accept blank tool call arguments by @milennalim in #20595\ndocs: clarify cloud model authentication by @ParthSareen in #20763\nnemochonk: address review follow-ups by @jaingaurav in #20663\nintegration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726\nmlxrunner: reject CUDA startup without a visible GPU by @jaingaurav in #20777\nint",
       "importance": 3,
       "status": "PRIMARY SOURCE"
@@ -286,6 +286,17 @@
       "summary": "arXiv:2612.38231v1 Announce Type: new \nAbstract: Darwin-27B is a closed-source, 27B-parameter model adapted from Qwen3.8-27B through continued pretraining (CPT) and supervised fine-tuning (SFT). It targets scientific knowledge, complex reasoning, and problem solving. We propose pairing it with the existing AIPOCH Open-Science workbench for task organization, tool execution, and evidence management. Internal AIPOCH evaluation materials report scores of 97.2%, 81.4%, 63.4%, 51.1%, and 96.0% on GPQA Diamond, SciCode, CritPt v2, HLE-Diamond, and MMMU-Pro, respectively. The same materials report scores of 18.2%, 63.4%, and 41.9% on Terminal-Bench-",
       "importance": 3,
       "status": "PREPRINT"
+    },
+    {
+      "id": "f4aa21de27acdcec41ef",
+      "title": "v0.40.26-rc1",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2026-12-24T04:00:55+00:00",
+      "summary": "llama.cpp: link CoreGraphics so GGUF models load on macOS 14 (#20870)",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
     },
     {
       "id": "b4cbb8037e3b6e4807b6",
@@ -4938,17 +4949,6 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "summary": "arXiv:2612.12108v1 Announce Type: new \nAbstract: Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. We configure Mem0 2.2.1 as one shared pool with per-user read gating (our construction: we omit Mem0's native per-user id, as its documented shared-namespace mode does). A co-tenant who only writes and reads its own records can then recover other users' private values: a wrong guess about a victim makes the extractor retrieve the victim's record wit",
       "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "af0c3445ac40d11a3d6e",
-      "title": "The MIT AI Systems Dataset: Environmental, Compute, and Workload Traces",
-      "url": "https://arxiv.org/abs/2612.12118",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "summary": "arXiv:2612.12118v1 Announce Type: new \nAbstract: Improving AI systems efficiency is a critical need driven by the increasing scale of these investments. Open data sets detailing the operations of AI systems can enable significant innovations in AI system efficiency. To serve this goal, we present an environmental, compute, and workload dataset from a multi-month data collection campaign in a supercomputing facility. The data sources included both system-level software probes and hardware readouts through kernel drivers. We also provide the time series from the facility management units responsible for air cooling and power delivery. The datas",
-      "importance": 2,
       "status": "PREPRINT"
     }
   ],
