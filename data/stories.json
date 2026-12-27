@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-27T08:53:26.684167+00:00",
+  "updated_at": "2026-12-27T16:14:59.600627+00:00",
   "stories": [
+    {
+      "id": "a696edd28276d6cb91fa",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "source_type": "Official",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "summary": "",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "ebf483e09d0479babda8",
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
@@ -4938,17 +4949,6 @@
       "published_at": "2026-12-09T17:01:50+00:00",
       "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.\nThe post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.",
       "importance": 4,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "68198ff7b36f869132cc",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI",
-      "source_type": "Official",
-      "published_at": "2026-12-09T17:00:00+00:00",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "importance": 3,
       "status": "PRIMARY SOURCE"
     }
   ],
