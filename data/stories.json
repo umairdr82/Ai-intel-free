@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:12:39.136126+00:00",
+  "updated_at": "2026-12-28T08:13:46.357659+00:00",
   "stories": [
     {
       "id": "a696edd28276d6cb91fa",
@@ -601,7 +601,7 @@
       "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
       "source": "Google Research",
       "source_type": "Official",
-      "published_at": "2026-12-23T15:21:10+00:00",
+      "published_at": "2026-12-23T15:21:00+00:00",
       "summary": "General Science",
       "importance": 3,
       "status": "PRIMARY SOURCE"
