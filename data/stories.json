@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-29T11:07:06.034478+00:00",
+  "updated_at": "2026-12-29T18:52:46.584356+00:00",
   "stories": [
+    {
+      "id": "b0c49d2403a8341e0bef",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "2270658696fa7f50e7b7",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
+    {
+      "id": "3a38614c1e110685cf66",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "source_type": "Official",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "6792515fdd87e35fc127",
       "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
@@ -4915,39 +4948,6 @@
       "source_type": "Preprint",
       "published_at": "2026-12-10T05:00:00+00:00",
       "summary": "arXiv:2612.13901v1 Announce Type: new \nAbstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output quality. However, naively deploying speculative ",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "57f21fa4cdc91e03ef2b",
-      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "url": "https://arxiv.org/abs/2612.13924",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.13924v1 Announce Type: new \nAbstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open, and most of their commit titles give no hint that the change is a security fix. PatchlessBench measures whether coding agents can find such fixes inside the window: each ta",
-      "importance": 3,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "a2a1c1c31cbaaf875b25",
-      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
-      "url": "https://arxiv.org/abs/2612.13959",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.13959v1 Announce Type: new \nAbstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probability, decision, and utility semantics of decision networks. To solve DTLPs, the leading technique is based on knowledge compilation. However, existing solutions scale poorly, as they either compile the full decision theory or enumerate decision strategies exhaustively. To address this, we present DTLPAC, an approximate solver for one-shot DTLPs that reformulates and ",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "301c84433cf215aa0856",
-      "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
-      "url": "https://arxiv.org/abs/2612.13965",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.13965v1 Announce Type: new \nAbstract: The proliferation of Retrieval-Augmented Generation (RAG) systems has driven distributed vector datastores to unprecedented scales, where retrieval latency and throughput become critical bottlenecks. Prior work has shown that partitioning datastores and routing queries to relevant shards can reduce retrieval overheads, but leaves significant performance on the table due to load imbalance across partitions and fixed search parameters that waste compute on easy queries.\n  To further improve retrieval efficiency and system throughput, we present Aldebaran, an algorithm-system co-design framework t",
       "importance": 2,
       "status": "PREPRINT"
     }
