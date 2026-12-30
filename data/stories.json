@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-30T16:10:54.562170+00:00",
+  "updated_at": "2026-12-30T22:09:39.144107+00:00",
   "stories": [
+    {
+      "id": "8cbec9d0547da97d6ffe",
+      "title": "v3.77.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+      "source": "OpenAI SDK",
+      "source_type": "Release",
+      "published_at": "2026-12-30T20:52:45+00:00",
+      "summary": "3.77.0 (2026-12-29)\nCompatibility notes\n\nVideo inputs. In stable and beta Responses requests, omit prompt_cache_breakpoint when you do not need it. The field remains optional, but type checkers now reject an explicit None.\nModel pagination. On a Models page, next_page_info() still returns None for compatibility. Use next_page_info(include_cursor=True) to inspect the next request or has_next_page() to check for more results. Both clients support these methods.\n\nFeatures\n\nModels. List models with cursor pagination and automatic iteration. Use after, limit, and order to control the results. (#4546) (0804861)\nModel types. The AllModels and Respon",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "15d0de84236a8e3f39a1",
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
@@ -4937,17 +4948,6 @@
       "source_type": "Official",
       "published_at": "2026-12-11T17:00:02+00:00",
       "summary": "Health & Bioscience",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "c7e5fbfad4d2aeeec205",
-      "title": "v0.40.22",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-      "source": "Ollama",
-      "source_type": "Release",
-      "published_at": "2026-12-11T15:53:01+00:00",
-      "summary": "Conversation paging\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.\nPaging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free. To change the size, expiration, or location, or to turn paging off, see the FAQ.\nDeepSeek V4.1 Flash\nDeepSeek's deepseek-v4.1-flash is now supported locally in Ollama on Apple hardware. It",
       "importance": 3,
       "status": "PRIMARY SOURCE"
     }
