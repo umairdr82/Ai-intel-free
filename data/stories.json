@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-30T07:57:26.839025+00:00",
+  "updated_at": "2026-12-30T16:10:54.562170+00:00",
   "stories": [
+    {
+      "id": "15d0de84236a8e3f39a1",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub AI",
+      "source_type": "Official",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+      "importance": 4,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "0706c566f5cbd20fbbe2",
       "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
@@ -4938,17 +4949,6 @@
       "published_at": "2026-12-11T15:53:01+00:00",
       "summary": "Conversation paging\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.\nPaging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free. To change the size, expiration, or location, or to turn paging off, see the FAQ.\nDeepSeek V4.1 Flash\nDeepSeek's deepseek-v4.1-flash is now supported locally in Ollama on Apple hardware. It",
       "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
-    {
-      "id": "c15bef7450e2c4bc4043",
-      "title": "Patch release v5.27.1",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-      "source": "Transformers",
-      "source_type": "Release",
-      "published_at": "2026-12-11T15:39:17+00:00",
-      "summary": "Patch release v5.27.1\nThis patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:\n\nKeep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec\nMove Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif\nPass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (#51756) by @qgallouedec\nFix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10",
-      "importance": 4,
       "status": "PRIMARY SOURCE"
     }
   ],
