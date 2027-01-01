@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-01T08:26:30.301973+00:00",
+  "updated_at": "2027-01-01T17:29:16.086154+00:00",
   "stories": [
+    {
+      "id": "b986add1664ebc08da6c",
+      "title": "v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2027-01-01T10:59:28+00:00",
+      "summary": "Apps moved from a browser download kept their quarantine flag, so macOS\nran them from a temporary mount. On upgrade, the old version's mount could\noutlive it and stop the new one from launching. Clear the flag before\ninstalling, as the old Electron app did.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
+    },
     {
       "id": "485af53fde999bc47125",
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
@@ -4937,17 +4948,6 @@
       "source_type": "Preprint",
       "published_at": "2026-12-14T05:00:00+00:00",
       "summary": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law ",
-      "importance": 2,
-      "status": "PREPRINT"
-    },
-    {
-      "id": "2438452aa6288d558fca",
-      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "url": "https://arxiv.org/abs/2612.17446",
-      "source": "arXiv AI",
-      "source_type": "Preprint",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "summary": "arXiv:2612.17446v1 Announce Type: new \nAbstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which an AI produces a test with a formal proof of vali",
       "importance": 2,
       "status": "PREPRINT"
     }
