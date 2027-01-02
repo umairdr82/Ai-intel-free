@@ -1,24 +1,13 @@
 {
-  "updated_at": "2027-01-01T23:43:52.231297+00:00",
+  "updated_at": "2027-01-02T06:29:21.907119+00:00",
   "stories": [
-    {
-      "id": "b986add1664ebc08da6c",
-      "title": "v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
-      "source": "Ollama",
-      "source_type": "Release",
-      "published_at": "2027-01-01T10:59:28+00:00",
-      "summary": "Apps moved from a browser download kept their quarantine flag, so macOS\nran them from a temporary mount. On upgrade, the old version's mount could\noutlive it and stop the new one from launching. Clear the flag before\ninstalling, as the old Electron app did.",
-      "importance": 3,
-      "status": "PRIMARY SOURCE"
-    },
     {
       "id": "485af53fde999bc47125",
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "url": "https://arxiv.org/abs/2612.49216",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49216v1 Announce Type: new \nAbstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we fo",
       "importance": 3,
       "status": "PREPRINT"
@@ -29,7 +18,7 @@
       "url": "https://arxiv.org/abs/2612.49247",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49247v1 Announce Type: new \nAbstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline v",
       "importance": 3,
       "status": "PREPRINT"
@@ -40,7 +29,7 @@
       "url": "https://arxiv.org/abs/2612.49257",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49257v1 Announce Type: new \nAbstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, probe $\\mathrm{AUROC}$ fell from $0.944$ at $500$ fi",
       "importance": 3,
       "status": "PREPRINT"
@@ -51,7 +40,7 @@
       "url": "https://arxiv.org/abs/2612.49295",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also r",
       "importance": 3,
       "status": "PREPRINT"
@@ -62,7 +51,7 @@
       "url": "https://arxiv.org/abs/2612.49305",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49305v1 Announce Type: new \nAbstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics. For the original Qwen engagement experiment, the expectation",
       "importance": 3,
       "status": "PREPRINT"
@@ -73,7 +62,7 @@
       "url": "https://arxiv.org/abs/2612.49306",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts. Within thi",
       "importance": 2,
       "status": "PREPRINT"
@@ -84,7 +73,7 @@
       "url": "https://arxiv.org/abs/2612.49312",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49312v1 Announce Type: new \nAbstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz Henglein, Anil Nerode, and Moshe Vardi.",
       "importance": 2,
       "status": "PREPRINT"
@@ -95,7 +84,7 @@
       "url": "https://arxiv.org/abs/2612.49335",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49335v1 Announce Type: new \nAbstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregis",
       "importance": 3,
       "status": "PREPRINT"
@@ -106,7 +95,7 @@
       "url": "https://arxiv.org/abs/2612.49351",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49351v1 Announce Type: new \nAbstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scale. On a development corpus of 33 environments with 54 planted defects it lowers expected loss from 474.0 for flagging everything to 57.0 (saving 417.0), but 25 of those environments are ours, and on the 8 third-party ones the saving is 76.0 (95% CI -",
       "importance": 2,
       "status": "PREPRINT"
@@ -117,7 +106,7 @@
       "url": "https://arxiv.org/abs/2612.49353",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49353v1 Announce Type: new \nAbstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and scor",
       "importance": 2,
       "status": "PREPRINT"
@@ -128,7 +117,7 @@
       "url": "https://arxiv.org/abs/2612.49363",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49363v1 Announce Type: new \nAbstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs). Using marketing as a testbed, AlignKG combines ontology-guided extraction, relation canonicalization, entity alignment, knowledge graph completion, and importance-weighted expert validation. Expert assessment of the evaluated ontology hierarchy yields 94.7% correctness. Ontology-guided filtering impr",
       "importance": 2,
       "status": "PREPRINT"
@@ -139,7 +128,7 @@
       "url": "https://arxiv.org/abs/2612.49391",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49391v1 Announce Type: new \nAbstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play. Our reproduction confirms their finding: a 20-step diffusion policy reaches 98.7 percent of targets with a human-like speed profile, while a mean squared error (MSE) policy produces movements that are too straight and too short, which a learned detector identifies almost perfectly. The diffusion cursor does jitter, though it reverses dir",
       "importance": 3,
       "status": "PREPRINT"
@@ -150,7 +139,7 @@
       "url": "https://arxiv.org/abs/2612.49404",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49404v1 Announce Type: new \nAbstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time user interactions. Consequently, current agents struggle to handle the non-deterministic, partially observable nature of modern web applications. This exposes fundamental flaws not just in the models themselves, but in current agent architectures and prompting strategies. To address these deficiencies, we introduce FullStackArena, a novel browser-u",
       "importance": 3,
       "status": "PREPRINT"
@@ -161,7 +150,7 @@
       "url": "https://arxiv.org/abs/2612.49412",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49412v1 Announce Type: new \nAbstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, and missed faults stay invisible. We propose qualification-based AI auditing: as in non-destructive testing, an auditor earns authority by finding hidden faults. The framework assesses six aspects of trust (data, model, explanation, operation, oversight, and agent conduct) with explicit engineering knowledge, and no aspect can c",
       "importance": 3,
       "status": "PREPRINT"
@@ -172,7 +161,7 @@
       "url": "https://arxiv.org/abs/2612.49421",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49421v1 Announce Type: new \nAbstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development require repeated simulation, and existing learning platforms do not support grid-edge coordination at the million device scale. We present SAGEflex, an ",
       "importance": 3,
       "status": "PREPRINT"
@@ -183,7 +172,7 @@
       "url": "https://arxiv.org/abs/2612.49431",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49431v1 Announce Type: new \nAbstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representation does not assume that the underlying autoregr",
       "importance": 3,
       "status": "PREPRINT"
@@ -194,7 +183,7 @@
       "url": "https://arxiv.org/abs/2612.49496",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49496v1 Announce Type: new \nAbstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware d",
       "importance": 2,
       "status": "PREPRINT"
@@ -205,7 +194,7 @@
       "url": "https://arxiv.org/abs/2612.49532",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49532v1 Announce Type: new \nAbstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading. An agentic judge checks the finished work against the author's rubric, and an attempt passes only if it meets at least 95% of the criteria. Across 36 model configurations, the top-scoring one, GPT 6.3 Astra, passes 40.7% of its attempts and the median passes 5.3%. Ten of the tasks have n",
       "importance": 3,
       "status": "PREPRINT"
@@ -216,7 +205,7 @@
       "url": "https://arxiv.org/abs/2612.49620",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49620v1 Announce Type: new \nAbstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct the forecast, with adaptive per-head scales and sparse protection for outliers. On 320 held-out requests with Qwen3.5-2B, ReCast-3 uses 40% less recurrent storage than a two-axis four-bit quantizer (1.50 vs. 2.50 MiB) and lowers mean total variation by 29.6%. It keeps measured next-token accuracy within 0.12 percentage points of the baseline and im",
       "importance": 2,
       "status": "PREPRINT"
@@ -227,7 +216,7 @@
       "url": "https://arxiv.org/abs/2612.49633",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49633v1 Announce Type: new \nAbstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward pass to determine boundaries, whereas the latter is br",
       "importance": 3,
       "status": "PREPRINT"
@@ -238,7 +227,7 @@
       "url": "https://arxiv.org/abs/2612.49639",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49639v1 Announce Type: new \nAbstract: An artificial agent acquires competence through the entire system that forms it, and the evidence for that competence depends on the same system. We introduce the System--Specification Alignment Problem (SSAP) as a constructive design problem: given an intended competence and the conditions under which it must hold, design and iteratively revise the entire system---from environment and learning procedure to assessment---so that it forms agents with that competence and provides evidence warranting claims about what they acquired. Three requirements govern that evidence: Form reports what formati",
       "importance": 3,
       "status": "PREPRINT"
@@ -249,7 +238,7 @@
       "url": "https://arxiv.org/abs/2612.49652",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49652v1 Announce Type: new \nAbstract: Despite recent advances in large language models, state-of-the-art web agents still suffer from high failure rates and lag behind human performance in diverse web environments. We attribute this limitation to greedy reasoning without explicit awareness of task progress, i.e., which essential steps have been completed and which remain. This often leads agents to skip key steps or produce incoherent and oscillatory trajectories. To address this, we propose MAPLE, a simple yet effective add-on method with MetA-PLan guided action generation and sElection. MAPLE enables web agents to track progress ",
       "importance": 3,
       "status": "PREPRINT"
@@ -260,7 +249,7 @@
       "url": "https://arxiv.org/abs/2612.49778",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49778v1 Announce Type: new \nAbstract: Cryo-electron microscopy (cryo-EM) density maps provide a common source of three-dimensional structural information for structure detection and automated model building, but most deep learning methods are developed for a specific downstream task or modeling workflow. How well representations learned from experimental density maps transfer across these tasks remains unclear. Here we present Cryomni, a cryo-EM foundation model that learns transferable representations of molecular structure directly from experimental density maps. Cryomni was pretrained using self-supervised 3D masked autoencoding",
       "importance": 3,
       "status": "PREPRINT"
@@ -271,7 +260,7 @@
       "url": "https://arxiv.org/abs/2612.49782",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49782v1 Announce Type: new \nAbstract: Language agents increasingly consolidate stored experiences to operate under bounded memory, yet consolidated memory is commonly evaluated by whether relevant information remains retrievable. We show that retrieval preservation does not imply preservation of the decisions supported by memory. Using a controlled intervention that holds target queries and outcome labels fixed while storing the same experiences in either original or consolidated form, we trace the effects of consolidation through the representation to retrieval to decision pathway. Aggregate retrieval success (Hit@3 of 87.06% in b",
       "importance": 3,
       "status": "PREPRINT"
@@ -282,10 +271,21 @@
       "url": "https://arxiv.org/abs/2612.49801",
       "source": "arXiv AI",
       "source_type": "Preprint",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49801v1 Announce Type: new \nAbstract: Professional work often turns on a detail that the request does not mention, such as a line in a patient's chart that makes a routine discharge unsafe. We ask how far reinforcement learning (RL) on expert-written tasks improves a model at such work. We post-train Inkling 2 Small, an open-weight model, on 3,874 such tasks, one model each for healthcare, finance, and law and one for tax and accounting, with the reward computed from each task's expert rubric. On Dayjob, Surge's benchmark of long workplace assignments, an attempt passes if it meets at least 95% of its task's criteria and, in law, a",
       "importance": 2,
       "status": "PREPRINT"
+    },
+    {
+      "id": "b986add1664ebc08da6c",
+      "title": "v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+      "source": "Ollama",
+      "source_type": "Release",
+      "published_at": "2027-01-01T10:59:28+00:00",
+      "summary": "Apps moved from a browser download kept their quarantine flag, so macOS\nran them from a temporary mount. On upgrade, the old version's mount could\noutlive it and stop the new one from launching. Clear the flag before\ninstalling, as the old Electron app did.",
+      "importance": 3,
+      "status": "PRIMARY SOURCE"
     },
     {
       "id": "02e796839ce502efced6",
